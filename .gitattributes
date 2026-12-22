@@ -1,0 +1,5 @@
+# Normal Git blobs. Do not use a clean/smudge filter or a textual merge.
+*.blend binary -filter
+blender/textures/** binary -filter
+*.pdf binary
+*.sh text eol=lf
