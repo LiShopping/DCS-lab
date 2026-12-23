@@ -2,7 +2,13 @@
 
 用于干湿闭环实验室项目汇报的 Blender 场景。当前可以切换规划与空架两种视图，调整设备外观、摆位和镜头。
 
-[当前进度与下一步](STATUS.md) · [模型索引](blender/README.md) · [认领任务和提交 PR](docs/collaboration.md)
+[两人任务表](STATUS.md#两人任务表) · [Agent 接手指南](AGENTS.md) · [模型索引](blender/README.md) · [协作与 PR](docs/collaboration.md)
+
+**第一次加入**　受邀协作者先做 [#1 复现工程](https://github.com/LiShopping/DCS-lab/issues/1)，负责人同时做 [#2 确认主线](https://github.com/LiShopping/DCS-lab/issues/2)。前者只读，后者只写文稿。接下来按[任务表](STATUS.md#两人任务表)交接。
+
+把下面这段发给协作者的 Agent 即可开始。已完成首次复现时，改用当前认领的 Issue 链接和任务描述。
+
+> 我是 DCS lab 的协作者。请在本地打开或完整克隆 https://github.com/LiShopping/DCS-lab ，读 AGENTS.md、README.md、STATUS.md 和 https://github.com/LiShopping/DCS-lab/issues/1 的正文与最新留言。按 #1 复现两个视图。告诉我检查结果、两张图的区别、下一项可做的任务，并拟一段简短的认领或验收留言。先不要改模型、发评论或推送。
 
 ![v06 规划展示。蓝垫双门在左下，绘生平台在左前，白柱居中，T20 在右前。](docs/overview.jpg)
 
@@ -15,10 +21,12 @@
 ```bash
 git clone https://github.com/LiShopping/DCS-lab.git
 cd DCS-lab
-blender blender/master.blend
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 blender/master.blend --python scripts/onboard.py
 ```
 
-也可以在 Blender 的「文件 → 打开」中选择 `blender/master.blend`。请保留整个仓库的目录结构，总装通过相对路径引用其余 13 个工程文件。若只想看模型，可下载并完整解压仓库 ZIP。
+已有副本时直接在仓库根目录运行最后一行。命令中的 `blender` 可替换为本机可执行文件。入门检查会加载总装和 13 份相对依赖，生成两张同机位预览。看到三行 `PASS` 和一行 `READY` 后，到终端提示的 `renders/onboarding-*/` 查看 `01-plan.png` 与 `02-rack.png`。每次运行都创建新目录，模型保持原样。
+
+用 Blender 的「文件 → 打开」选择 `blender/master.blend` 即可查看和编辑。请保留仓库目录结构。只想看模型也可下载并完整解压仓库 ZIP。
 
 1. 在窗口右上角切换视图层。**01 · 规划展示** 显示绘生主平台，**02 · 空架对照** 显示相同位置的预留架。
 2. 按小键盘 `7` 看俯视，按 `0` 看相机。没有小键盘时，在「视图」菜单中选择视点或相机。按 `F12` 查看渲染。
@@ -26,9 +34,9 @@ blender blender/master.blend
 
 ## 开始参与
 
-先看 [STATUS](STATUS.md)，再在 Issue 写明自己要改的文件。同一时间每个 `.blend` 只交给一位编辑者。用独立分支提交 PR，附同机位预览、检查结果和交接说明。有写入权限的成员可直接推分支，其他协作者从 Fork 发起 PR。
+接受仓库邀请的成员可在本仓库推送任务分支，并向 `main` 发起 PR。先在[开放任务](https://github.com/LiShopping/DCS-lab/issues)确认谁在做什么。同一时间每个 `.blend` 只交给一位编辑者。两人互审，由负责人合入。首次只读复现只需在 Issue 回报。
 
-从仓库根目录运行以下只读检查。命令中的 `blender` 可替换为本机 Blender 可执行文件的路径。
+平时只检查模型、无需生成图片时，从仓库根目录运行以下命令。
 
 ```bash
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 blender/master.blend --python scripts/check_scene.py
