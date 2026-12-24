@@ -1,24 +1,24 @@
 # 项目状态 · v06
 
-2026-12-23 更新 · v06 公开示意版已通过首轮查看。两人先分别复现工程和确认汇报主线，之后汇合到分镜和运镜试片。
+2026-12-24 更新 · **当前只做 [#2 设备排布](https://github.com/LiShopping/DCS-lab/issues/2)。** 以修改后的计划为准，v06 用于对照。负责人确认排布后，协作者再设计汇报叙事。
 
 [打开方式](README.md) · [Agent 接手指南](AGENTS.md) · [分件索引](blender/README.md) · [任务交接](docs/collaboration.md) · [查看 Issue](https://github.com/LiShopping/DCS-lab/issues)
 
 ## 两人任务表
 
-**A 负责汇报内容和最终整合，B 负责独立复现和画面试做。** 这是建议分工，可在 Issue 中互换。A、B 互相审阅。按链接查看实际认领人、前置结论和最新进度，Git 克隆只包含仓库文件。
+协作者 B 整理布局，负责人 A 在 #2 确认采用哪一版。之后 B 起草叙事，A 核实事实和对外表述。原三张构图试验暂停，已有工作保留。详见[分工调整留言](https://github.com/LiShopping/DCS-lab/issues/3#issuecomment-8017741300)。
 
-| 任务 | 建议接手人 | 开始条件 | 交付给另一人 |
+| 任务 | 接手人 | 状态 | 如何交接 |
 | --- | --- | --- | --- |
-| [#1 复现公开场景](https://github.com/LiShopping/DCS-lab/issues/1) | B | 可立即开始 | 比较规划与空架，在 Issue 回复检查结果，无需 PR |
-| [#2 确认汇报主线](https://github.com/LiShopping/DCS-lab/issues/2) | A | 可立即开始 | `docs/film/brief.md`，一句结论与画面依据 |
-| [#3 试做三张构图](https://github.com/LiShopping/DCS-lab/issues/3) | B | #1 通过，可与 #2 并行 | `docs/film/framing.md`，在 PR 附三张预览 |
-| [#4 编排首版分镜](https://github.com/LiShopping/DCS-lab/issues/4) | A | #2 和 #3 均确认 | `docs/film/storyboard.md`，选定一段试片 |
-| [#5 低清动态预演](https://github.com/LiShopping/DCS-lab/issues/5) | B | #4 选定段落 | `scripts/shots/first_preview.py` 和 `docs/film/first-preview.md`，A 重放复核 |
+| [#1 复现公开场景](https://github.com/LiShopping/DCS-lab/issues/1) | B | 已完成 | A 已复核，两个视图均通过 |
+| [#2 定稿设备排布](https://github.com/LiShopping/DCS-lab/issues/2) | B | **当前任务** | 在 #2 发整体俯视图或标注草图，说明位置、朝向变化及待确认项。A 在此确认版本 |
+| [#3 设计汇报叙事](https://github.com/LiShopping/DCS-lab/issues/3) | B | 等待 #2 确认 | 按定稿布局写 `docs/film/brief.md`，通过 PR 交 A 复核 |
+| [#4 构图与分镜](https://github.com/LiShopping/DCS-lab/issues/4) | 待定 | 暂缓 | #3 确认后再讨论 |
+| [#5 运镜、渲染与预演](https://github.com/LiShopping/DCS-lab/issues/5) | 待定 | 暂缓 | #4 确认后再讨论 |
 
-表中的交付路径是计划新增的文件。五项工作均可在原有 14 份工程保持只读的情况下完成。由 A 汇总阶段性结论，日常任务的实时状态留在对应 Issue 与 PR。
+#2 只需可公开的示意图和简短说明，普通视口截图即可，无需 PR。试摆使用本地副本，保留 14 份源工程。最新进度以对应 Issue 和 PR 为准。
 
-## 这版可以看什么
+## v06 对照基准
 
 | 范围 | 状态 | 复核位置 |
 | --- | --- | --- |
@@ -27,7 +27,7 @@
 | 绘生 | 已做规划主平台与空架对照 | 切换两个视图层。八组移液工作站及独立桌架暂不入场，位置待定 |
 | 后排与展桌 | 已摆放双窗主柜、边柜、罐体、冻存柜、长桌与四件桌面设备 | 11、20 集合。96XL 仍在室外，未纳入本工程 |
 | 工程协作 | 公开示意版已整理，依赖和两种视图均通过 Blender 检查 | 从 [master.blend](blender/master.blend) 进入，先运行[检查](README.md#开始参与) |
-| 汇报片 | 已确定视觉方向，脚本、动态预演和成片待制作 | 从任务 #2 开始梳理主线 |
+| 汇报片 | 已确定视觉方向，叙事待设计 | 以 #2 确认的布局为依据，再做 #3 |
 
 这里记录的是建模和影片进度。预留架与规划设备在同一位置互斥显示。设备联动、安装或运行状态需单独核实。
 
@@ -35,4 +35,4 @@
 
 汇报面向学院、学校领导和项目负责人，重点是建设价值、现阶段成果和下一步。画面以写实材质、自然光和克制的文字为主。用连续运镜交代多台设备的关系，关键设备可以单独做旋转和分件展示。片长随叙事确定，PPT 现场讲解、配音或两者结合均待选。
 
-看完试片后，两人共同确定镜头节奏、字画配合与现场讲解方式。后续新增设备的摆位另开任务处理。
+本轮按修改后的计划调整现有设备的排布。具体镜头、分镜和渲染方式留待后续讨论。

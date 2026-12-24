@@ -4,11 +4,11 @@
 
 [两人任务表](STATUS.md#两人任务表) · [Agent 接手指南](AGENTS.md) · [模型索引](blender/README.md) · [协作与 PR](docs/collaboration.md)
 
-**第一次加入**　受邀协作者先做 [#1 复现工程](https://github.com/LiShopping/DCS-lab/issues/1)，负责人同时做 [#2 确认主线](https://github.com/LiShopping/DCS-lab/issues/2)。前者只读，后者只写文稿。接下来按[任务表](STATUS.md#两人任务表)交接。
+**当前任务**　[#1 复现工程](https://github.com/LiShopping/DCS-lab/issues/1) 已通过。协作者先按修改后的计划整理 [#2 设备排布](https://github.com/LiShopping/DCS-lab/issues/2)，在 Issue 中发图和简短说明。负责人确认排布后再启动 [#3 汇报叙事](https://github.com/LiShopping/DCS-lab/issues/3)。构图、分镜和渲染以后再讨论。
 
-把下面这段发给协作者的 Agent 即可开始。已完成首次复现时，改用当前认领的 Issue 链接和任务描述。
+协作者可把下面这段发给自己的 Agent。
 
-> 我是 DCS lab 的协作者。请在本地打开或完整克隆 https://github.com/LiShopping/DCS-lab ，读 AGENTS.md、README.md、STATUS.md 和 https://github.com/LiShopping/DCS-lab/issues/1 的正文与最新留言。按 #1 复现两个视图。告诉我检查结果、两张图的区别、下一项可做的任务，并拟一段简短的认领或验收留言。先不要改模型、发评论或推送。
+> 我是 DCS lab 的协作者。请先读 AGENTS.md、STATUS.md 和 https://github.com/LiShopping/DCS-lab/issues/2 的正文及最新留言。用 v06 作对照，根据修改后的计划整理整体排布。若最新计划不完整，请先列出影响摆位的疑问。只在本地副本试摆，给我一张可公开的俯视图或标注草图和简短的变化说明。保留原工程，先不发评论或推送。
 
 ![v06 规划展示。蓝垫双门在左下，绘生平台在左前，白柱居中，T20 在右前。](docs/overview.jpg)
 
