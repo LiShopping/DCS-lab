@@ -6,9 +6,18 @@ import bpy
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "blender"
-LAYERS = {"01 · 规划展示": "E02A", "02 · 空架对照": "E02"}
+VIEW = "01 · 现场现状"
 DESK = {"E09", "E10", "E11", "E12"}
-SHARED = {"E03", "A01", "E04", "E05", "BENCH", "P", "E06"} | DESK
+# v1 visual grid from PR #6, in Blender units. Root X, Y and heading in degrees.
+# Some origins, including T20's, are offset from their geometry centres.
+POSES = {
+    "E02": (2.75, 4.00, 90), "E06": (6.75, 2.75, 90),
+    "P": (4.75, 6.75, 90), "SIDE": (4.50, 8.00, 0), "CART": (7.50, 12.25, 0),
+    "E03": (1.50, 11.75, 180), "A01": (2.75, 11.75, 180),
+    "E04": (3.00, 10.50, 180), "E05": (4.50, 11.00, 180),
+    "BENCH": (7.25, 9.25, 90), "E09": (7.65, 7.00, 90), "E10": (7.60, 7.50, 90),
+    "E11": (7.45, 9.25, 90), "E12": (7.80, 11.55, 90),
+}
 EPS = 0.0001
 
 
@@ -29,7 +38,7 @@ def check_links():
         assert path.stem not in {"E01", "E02B"}, lib.name
         files.add(path)
     expected = set(ROOT.rglob("*.blend"))
-    assert files == expected, ("Check scene dependencies", files ^ expected)
+    assert len(files) == 14 and files == expected, ("Check scene dependencies", files ^ expected)
     print("PASS", len(files), "Blender files, relative paths, no missing objects")
 
 
@@ -63,17 +72,38 @@ def world_boxes():
     return boxes
 
 
-def check_layout(layer):
-    bpy.context.window.view_layer = layer
+def check_current_scene():
+    scene = bpy.context.scene
+    assert scene.get("版本") == "v1" and list(scene.view_layers.keys()) == [VIEW], "Expected v1"
+    layer = bpy.context.view_layer
+    assert layer.name == VIEW and layer.use
     layer.update()
+    roots = {o["ID"]: o for o in scene.objects if o.get("ID")}
+    planned = roots["E02A"]
+    assert planned.name not in layer.objects
+    assert all(c.hide_render and c.hide_viewport for c in planned.users_collection)
+    for key, (x, y, yaw) in POSES.items():
+        obj = roots[key]
+        assert obj.name in layer.objects and not obj.hide_render, key
+        matrix = obj.matrix_world
+        assert np.allclose(matrix.translation[:2], (x, y), atol=EPS, rtol=0), key
+        angle = np.degrees(matrix.to_euler().z)
+        assert abs((angle - yaw + 180) % 360 - 180) < .01, key
+    assert all(roots[k].parent == roots["BENCH"] for k in DESK)
+    assert roots["A01"].parent == roots["E03"] and roots["E04"].parent == roots["E05"]
+    print("PASS", VIEW, "v1 poses, parents and planned asset exclusion")
+
+
+def check_layout():
     boxes = world_boxes()
     placed = {key for key in boxes if not key.startswith("AUX:")}
-    assert placed == SHARED | {LAYERS[layer.name]}, (layer.name, placed)
+    assert placed == set(POSES), ("Unexpected or missing groups", placed ^ set(POSES))
+    assert sum(k.startswith("AUX:显示屏 · 深色面板") for k in boxes) == 4
     objs = bpy.data.objects
     floor = np.asarray(objs["地坪 · 室内边界"].dimensions[:2])
     p, q = boxes["P"]
     assert (q - p)[1] > (q - p)[0]
-    assert abs((q[1] + p[1]) / 2 - objs["通道 · 盖板"].location.y) < EPS
+    assert np.allclose((p + q)[:2] / 2, POSES["P"][:2], atol=EPS, rtol=0)
     mat, door = objs["蓝色地垫"], objs["双门 · 门槛"]
     assert abs(mat.location.x - door.location.x - door.dimensions.x / 4) < EPS
     assert mat.dimensions.x <= door.dimensions.x / 2 + EPS
@@ -95,12 +125,11 @@ def check_layout(layer):
         c, d = boxes[j]
         overlap = np.minimum(b, d) - np.maximum(a, c)
         assert not (overlap > EPS).all(), ("Overlapping bounds", i, j, overlap)
-    print("PASS", layer.name, "visible groups, alignment, supports, bounds")
+    print("PASS", "visible groups, four displays, right entrance mat, supports and bounds")
 
 
 if __name__ == "__main__":
-    scene = bpy.context.scene
-    assert bpy.app.background and set(scene.view_layers.keys()) == set(LAYERS)
+    assert bpy.app.background
     check_links()
-    for view_layer in scene.view_layers:
-        check_layout(view_layer)
+    check_current_scene()
+    check_layout()
