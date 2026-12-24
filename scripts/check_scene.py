@@ -6,12 +6,13 @@ import bpy
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "blender"
-VIEW = "01 · 现场现状"
+VIEW = "01 · T7 试摆"
 DESK = {"E09", "E10", "E11", "E12"}
-# v1 visual grid from PR #6, in Blender units. Root X, Y and heading in degrees.
+# v1.0 inherits the v1 grid. T7 takes the original rack's pose.
+# Root X, Y and heading in degrees.
 # Some origins, including T20's, are offset from their geometry centres.
 POSES = {
-    "E02": (2.75, 4.00, 90), "E06": (6.75, 2.75, 90),
+    "E13": (2.75, 4.00, 90), "E06": (6.75, 2.75, 90),
     "P": (4.75, 6.75, 90), "SIDE": (4.50, 8.00, 0), "CART": (7.50, 12.25, 0),
     "E03": (1.50, 11.75, 180), "A01": (2.75, 11.75, 180),
     "E04": (3.00, 10.50, 180), "E05": (4.50, 11.00, 180),
@@ -38,7 +39,7 @@ def check_links():
         assert path.stem not in {"E01", "E02B"}, lib.name
         files.add(path)
     expected = set(ROOT.rglob("*.blend"))
-    assert len(files) == 14 and files == expected, ("Check scene dependencies", files ^ expected)
+    assert len(files) == 15 and files == expected, ("Check scene dependencies", files ^ expected)
     print("PASS", len(files), "Blender files, relative paths, no missing objects")
 
 
@@ -74,14 +75,20 @@ def world_boxes():
 
 def check_current_scene():
     scene = bpy.context.scene
-    assert scene.get("版本") == "v1" and list(scene.view_layers.keys()) == [VIEW], "Expected v1"
+    assert scene.get("版本") == "v1.0" and list(scene.view_layers.keys()) == [VIEW], "Expected v1.0"
     layer = bpy.context.view_layer
     assert layer.name == VIEW and layer.use
     layer.update()
     roots = {o["ID"]: o for o in scene.objects if o.get("ID")}
-    planned = roots["E02A"]
-    assert planned.name not in layer.objects
-    assert all(c.hide_render and c.hide_viewport for c in planned.users_collection)
+    for key in ("E02", "E02A"):
+        hidden = roots[key]
+        assert hidden.name not in layer.objects, key
+        assert all(c.hide_render and c.hide_viewport for c in hidden.users_collection), key
+    t7 = roots["E13"]
+    assert t7.instance_type == "COLLECTION" and t7.instance_collection.name == "E13_DNBSEQ_T7"
+    assert t7.instance_collection.library.filepath == "//equipment/E13.blend"
+    assert np.allclose(t7.matrix_world.to_scale(), (1, 1, 1), atol=EPS, rtol=0)
+    assert not t7.hide_get() and all(not c.hide_render for c in t7.users_collection)
     for key, (x, y, yaw) in POSES.items():
         obj = roots[key]
         assert obj.name in layer.objects and not obj.hide_render, key
@@ -91,7 +98,7 @@ def check_current_scene():
         assert abs((angle - yaw + 180) % 360 - 180) < .01, key
     assert all(roots[k].parent == roots["BENCH"] for k in DESK)
     assert roots["A01"].parent == roots["E03"] and roots["E04"].parent == roots["E05"]
-    print("PASS", VIEW, "v1 poses, parents and planned asset exclusion")
+    print("PASS", VIEW, "v1.0 poses and parents, T7 visible, rack and E02A hidden")
 
 
 def check_layout():
@@ -99,6 +106,10 @@ def check_layout():
     placed = {key for key in boxes if not key.startswith("AUX:")}
     assert placed == set(POSES), ("Unexpected or missing groups", placed ^ set(POSES))
     assert sum(k.startswith("AUX:显示屏 · 深色面板") for k in boxes) == 4
+    # World extents after the quarter-turn. Check the evaluated instance, including feet.
+    low, high = boxes["E13"]
+    assert np.allclose(high - low, (.903, 1.656, 1.815), atol=EPS, rtol=0), "T7 extents"
+    assert np.allclose((low + high)[:2] / 2, POSES["E13"][:2], atol=EPS, rtol=0), "T7 center"
     objs = bpy.data.objects
     floor = np.asarray(objs["地坪 · 室内边界"].dimensions[:2])
     p, q = boxes["P"]
