@@ -4,6 +4,8 @@
 
 [打开方式](README.md) · [Agent 接手指南](AGENTS.md) · [分件索引](blender/README.md) · [任务交接](docs/collaboration.md)
 
+**模型补充**　main 在 v1.0 之后新增 [96XL、绘生配药工作站、G99、E25](blender/README.md#独立设备) 四份独立工程。玻璃房主场景和 14 份分件保持原样，四套设备的位置待定。
+
 ## 两人任务表
 
 A 为项目负责人，B 为协作者。需要改动同一份工程时，先协调编辑权。

@@ -8,6 +8,12 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1] / "blender"
 VIEW = "01 · T7 试摆"
 DESK = {"E09", "E10", "E11", "E12"}
+STANDALONE = {
+    "E01_96XL.blend": "E01_96XL_PROXY",
+    "E02B_Huisheng.blend": "E02B_HUISHENG_STATION",
+    "E14_G99.blend": "E14_DNBSEQ_G99",
+    "E15_E25.blend": "E15_DNBSEQ_E25",
+}
 # v1.0 inherits the v1 grid. T7 takes the original rack's pose.
 # Root X, Y and heading in degrees.
 # Some origins, including T20's, are offset from their geometry centres.
@@ -30,17 +36,25 @@ def check_links():
     assert not data.texts and not data.movieclips and not data.sounds
     assert not any(i.packed_file or i.filepath for i in data.images)
     assert not any(obj.is_missing for obj in data.objects)
-    assert not any(obj.get("ID") in {"E01", "E02B", "BENCH_B"} for obj in data.objects)
+    excluded = {name.split("_")[0] for name in STANDALONE} | {"BENCH_B"}
+    assert not any(obj.get("ID") in excluded for obj in data.objects)
+    assert not any(name in data.collections for name in STANDALONE.values())
     files = {master}
     for lib in data.libraries:
         assert lib.filepath.startswith("//") and not lib.is_missing, lib.name
         path = Path(bpy.path.abspath(lib.filepath)).resolve()
         assert path.is_relative_to(ROOT) and path.is_file(), lib.name
-        assert path.stem not in {"E01", "E02B"}, lib.name
+        assert path.stem not in excluded and not path.is_relative_to(ROOT / "standalone"), lib.name
         files.add(path)
-    expected = set(ROOT.rglob("*.blend"))
+    independent = {ROOT / "standalone" / name for name in STANDALONE}
+    expected = set(ROOT.rglob("*.blend")) - independent
     assert len(files) == 15 and files == expected, ("Check scene dependencies", files ^ expected)
-    print("PASS", len(files), "Blender files, relative paths, no missing objects")
+    # Inspect the file catalogues only. Do not append anything to the assembly.
+    for path in sorted(independent):
+        assert path.is_file(), ("Missing standalone model", path.name)
+        with data.libraries.load(str(path), link=False) as (source, _):
+            assert STANDALONE[path.name] in source.collections, path.name
+    print("PASS", len(files), "scene files,", len(independent), "standalone models, relative links intact")
 
 
 def world_boxes():

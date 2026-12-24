@@ -14,6 +14,19 @@
 
 T20 的 [机械臂](equipment/T20/parts/arm.blend)、[柜体](equipment/T20/parts/cabinets.blend) 与[光学柜](equipment/T20/parts/optics.blend) 分库存放。若只修改局部外观，仅提交该分件即可。总装通过 T20 工程间接加载三者。
 
+## 独立设备
+
+这四份工程独立存放在 `standalone/`，主场景不加载它们。直接打开文件即可编辑。试摆时先保存场景副本，再用「文件 → 链接 → Collection」选择下表的顶层集合，启用相对路径，移动本地集合实例。各机正面朝 −Y，+Z 向上，原点在底部。
+
+| 模型 | 顶层集合 | 可调整的部分 |
+| --- | --- | --- |
+| [96XL](standalone/E01_96XL.blend) | `E01_96XL_PROXY` | 主机、底柜、挂屏和顶罩独立分组。按展示比例制作，留意右侧托盘外伸 |
+| [绘生配药工作站](standalone/E02B_Huisheng.blend) | `E02B_HUISHENG_STATION` | 八组可单独移动，同类网格共享。规划外观，未配桌架 |
+| [DNBSEQ-G99](standalone/E14_G99.blend) | `E14_DNBSEQ_G99` | 闭合外观，屏幕与灯带分别用 LCD、Wave 材质 |
+| [DNBSEQ-E25](standalone/E15_E25.blend) | `E15_DNBSEQ_E25` | 计算模块和主机可分开。选 `E15 \| 03 Display hinge X` 调局部 X 旋转，0° 收屏，默认 44° |
+
+绘生主平台 E02A 与配药工作站 E02B 分开建模。E02A 已作为隐藏分件随主场景分发。以上设备仅用于外观与构图评审。
+
 ## 保存前
 
 - 保留唯一的试摆视图层。集合 32 中的 T7 可见，30 和 31 保持隐藏。白柱使用总装中的 P。T7 外观参考厂商资料，正面轴向按三列面板推定，侧背和轮脚为示意。

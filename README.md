@@ -10,7 +10,9 @@
 
 ## 打开工程
 
-使用普通 Git，无需 Git LFS、MCP 或第三方插件。也可[下载 v1.0](https://github.com/LiShopping/DCS-lab/archive/refs/tags/v1.0.zip)并完整解压。
+使用普通 Git，无需 Git LFS、MCP 或第三方插件。也可[下载含独立设备的完整工程](https://github.com/LiShopping/DCS-lab/archive/refs/heads/main.zip)并完整解压。
+
+**未摆入玻璃房的设备**　[96XL](blender/standalone/E01_96XL.blend)、[绘生配药工作站](blender/standalone/E02B_Huisheng.blend)、[G99](blender/standalone/E14_G99.blend)、[E25](blender/standalone/E15_E25.blend) 可分别打开。[模型索引](blender/README.md#独立设备)列出了集合和可调部件。四份文件随 main 提供，[原 v1.0 标签](https://github.com/LiShopping/DCS-lab/tree/v1.0) 保留补充前的主场景和分件。
 
 ```bash
 git clone --depth 1 --no-tags https://github.com/LiShopping/DCS-lab.git
