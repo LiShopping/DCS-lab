@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="1090" viewBox="0 0 1340 1090" role="img" aria-labelledby="title desc">
+<title id="title">DCS 实验室设备排布复核</title>
+<desc id="desc">入口在下，左图为公开 v06 空架视图，右图为现状示意。T20 整组旋转，空架靠近中柱，双桌与时空一体机保留，南侧柜体正面朝南。</desc>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1340" height="1090" fill="#ffffff" stroke="none" stroke-width="1" rx="0" />
+<rect x="38" y="26" width="7" height="38" fill="#006d67" stroke="none" stroke-width="1" rx="0" />
+<text x="60" y="56.6" font-size="33" text-anchor="start" fill="#16324a" font-weight="700">DCS LAB   /   设备排布复核</text>
+<text x="1293" y="53.7" font-size="22" text-anchor="end" fill="#006d67" font-weight="650">上南　下北　左东　右西</text>
+<path d="M38 88 L1302 88" stroke="#16324a" stroke-width="2" />
+<path d="M670 114 L670 963" stroke="#cedbe1" stroke-width="1.5" />
+<text x="63" y="139.8" font-size="25" text-anchor="start" fill="#16324a" font-weight="700">01   v06 · 空架对照</text>
+<rect x="63" y="176" width="540" height="702" fill="#f9fbfc" stroke="none" stroke-width="1" rx="0" />
+<path d="M117 878 L117 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M171 878 L171 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M225 878 L225 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M279 878 L279 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M333 878 L333 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M387 878 L387 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M441 878 L441 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M495 878 L495 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M549 878 L549 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 824 L603 824" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 770 L603 770" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 716 L603 716" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 662 L603 662" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 608 L603 608" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 554 L603 554" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 500 L603 500" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 446 L603 446" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 392 L603 392" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 338 L603 338" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 284 L603 284" stroke="#e3ebef" stroke-width="1" />
+<path d="M63 230 L603 230" stroke="#e3ebef" stroke-width="1" />
+<rect x="63" y="475.7" width="54" height="102.6" fill="#ebf0f4" stroke="#587180" stroke-width="1.5" rx="0" />
+<text x="90" y="512.7" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">消</text>
+<text x="90" y="533" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">洗</text>
+<text x="90" y="553.2" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">间</text>
+<rect x="88.7" y="204.4" width="78.3" height="51.3" fill="#ebf0f4" stroke="#587180" stroke-width="1.6" rx="2" />
+<path d="M91.6 251.6 L164 251.6" stroke="#587180" stroke-width="4" />
+<text x="127.8" y="236" font-size="17" text-anchor="middle" fill="#16324a" font-weight="600">合成仪</text>
+<rect x="171" y="206.9" width="32.4" height="47.3" fill="#ebf0f4" stroke="#587180" stroke-width="1.6" rx="2" />
+<path d="M173.9 250.1 L200.5 250.1" stroke="#587180" stroke-width="4" />
+<text x="187.2" y="227.4" font-size="13" text-anchor="middle" fill="#16324a" font-weight="550">边</text>
+<text x="187.2" y="242.8" font-size="13" text-anchor="middle" fill="#16324a" font-weight="550">柜</text>
+<rect x="265.5" y="203" width="81" height="108" fill="#ebf0f4" stroke="#587180" stroke-width="1.6" rx="8" />
+<path d="M268.4 307 L343.6 307" stroke="#587180" stroke-width="4" />
+<text x="306" y="263" font-size="17" text-anchor="middle" fill="#16324a" font-weight="600">冻存柜</text>
+<circle cx="235.8" cy="284" r="19" fill="#ebf0f4" stroke="#587180" stroke-width="1.6"/>
+<text x="235.8" y="289.3" font-size="15" text-anchor="middle" fill="#587180" font-weight="600">罐</text>
+<rect x="281.7" y="486.5" width="59.4" height="81" fill="#516b7e" stroke="#16324a" stroke-width="1.2" rx="1" />
+<text x="311.4" y="533" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="600">白柱</text>
+<rect x="117" y="602.6" width="86.4" height="162" fill="#ebf0f4" stroke="#587180" stroke-width="1.8" rx="0" />
+<path d="M119.7 758.1 L200.7 758.1" stroke="#587180" stroke-width="1.25" />
+<path d="M119.7 716 L200.7 716" stroke="#587180" stroke-width="1.25" />
+<path d="M119.7 651.2 L200.7 651.2" stroke="#587180" stroke-width="1.25" />
+<path d="M119.7 609.1 L200.7 609.1" stroke="#587180" stroke-width="1.25" />
+<text x="160.2" y="690.2" font-size="19" text-anchor="middle" fill="#587180" font-weight="700">空架</text>
+<rect x="446.4" y="203" width="75.6" height="270" fill="#ebf0f4" stroke="#587180" stroke-width="2.2" rx="3" />
+<rect x="489.3" y="438.2" width="11.3" height="15.7" fill="#587180" stroke="none" stroke-width="1" rx="0" />
+<rect x="484.2" y="393.8" width="21.6" height="18" fill="#587180" stroke="none" stroke-width="1" rx="0" />
+<rect x="490.8" y="237" width="8.3" height="7.6" fill="#587180" stroke="none" stroke-width="1" rx="0" />
+<rect x="462.3" y="288.1" width="43.8" height="78.3" fill="#ffffff" stroke="#587180" stroke-width="1.6" rx="3" />
+<text x="484.2" y="302.8" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">时</text>
+<text x="484.2" y="317.1" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">空</text>
+<text x="484.2" y="331.4" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">一</text>
+<text x="484.2" y="345.7" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">体</text>
+<text x="484.2" y="360" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">机</text>
+<path d="M503.1 362.8 L503.1 291.6" stroke="#587180" stroke-width="3" />
+<text x="463.7" y="418.9" font-size="16" text-anchor="middle" fill="#587180" font-weight="550">拼</text>
+<text x="463.7" y="437.9" font-size="16" text-anchor="middle" fill="#587180" font-weight="550">桌</text>
+<rect x="354.6" y="588.8" width="225.1" height="256.8" fill="#f1f6fb" stroke="#205881" stroke-width="1.6" rx="0" stroke-dasharray="7 4"/>
+<rect x="421" y="594.5" width="94.5" height="65.9" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="523.6" y="662" width="48.6" height="59.4" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="521.5" y="593.4" width="50.2" height="62.1" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="363.2" y="669.6" width="51.3" height="65.9" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="514.4" y="785.7" width="61" height="45.4" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="404.3" y="775.4" width="41.6" height="62.1" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="515" y="728.4" width="61" height="51.3" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="451.8" y="763" width="55.1" height="72.9" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="364.3" y="773.2" width="32.4" height="65.5" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="425.2" y="700.2" width="84" height="34" fill="#ffffff" stroke="#205881" stroke-width="1" rx="5" />
+<text x="467.2" y="724.5" font-size="21" text-anchor="middle" fill="#205881" font-weight="700">T20</text>
+<path d="M354.6 845.6 L579.7 845.6" stroke="#205881" stroke-width="3.6" />
+<path d="M354.6 845.6 L354.6 588.8" stroke="#205881" stroke-width="3.6" />
+<rect x="135.9" y="842.4" width="48.6" height="32.4" fill="#c2dded" stroke="#80abcd" stroke-width="1" rx="0" />
+<rect x="63" y="176" width="540" height="702" fill="none" stroke="#16324a" stroke-width="3" rx="0" />
+<path d="M79.2 878 L187.2 878" stroke="#ffffff" stroke-width="4" />
+<path d="M79.2 878 L187.2 878" stroke="#006d67" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="133.2" y="909.3" font-size="18" text-anchor="middle" fill="#006d67" font-weight="650">↑ 入口</text>
+<text x="603" y="909" font-size="17" text-anchor="end" fill="#587180" font-weight="500">公开工程原布局</text>
+<text x="63" y="953.7" font-size="19" text-anchor="start" fill="#587180" font-weight="550">图中粗边标出柜面与 T20 围栏所在侧。</text>
+<text x="737" y="139.8" font-size="25" text-anchor="start" fill="#006d67" font-weight="700">02   现状示意 · 待确认</text>
+<rect x="737" y="176" width="540" height="702" fill="#f9fbfc" stroke="none" stroke-width="1" rx="0" />
+<path d="M791 878 L791 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M845 878 L845 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M899 878 L899 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M953 878 L953 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M1007 878 L1007 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M1061 878 L1061 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M1115 878 L1115 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M1169 878 L1169 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M1223 878 L1223 176" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 824 L1277 824" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 770 L1277 770" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 716 L1277 716" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 662 L1277 662" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 608 L1277 608" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 554 L1277 554" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 500 L1277 500" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 446 L1277 446" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 392 L1277 392" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 338 L1277 338" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 284 L1277 284" stroke="#e3ebef" stroke-width="1" />
+<path d="M737 230 L1277 230" stroke="#e3ebef" stroke-width="1" />
+<rect x="737" y="475.7" width="54" height="102.6" fill="#ebf0f4" stroke="#587180" stroke-width="1.5" rx="0" />
+<text x="764" y="512.7" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">消</text>
+<text x="764" y="533" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">洗</text>
+<text x="764" y="553.2" font-size="17" text-anchor="middle" fill="#587180" font-weight="550">间</text>
+<rect x="778.9" y="217.9" width="78.3" height="51.3" fill="#e5f4ef" stroke="#006d67" stroke-width="1.6" rx="2" />
+<path d="M781.8 221.9 L854.2 221.9" stroke="#006d67" stroke-width="4" />
+<text x="818" y="249.5" font-size="17" text-anchor="middle" fill="#16324a" font-weight="600">合成仪</text>
+<rect x="869.3" y="219.3" width="32.4" height="47.3" fill="#e5f4ef" stroke="#006d67" stroke-width="1.6" rx="2" />
+<path d="M872.2 223.4 L898.8 223.4" stroke="#006d67" stroke-width="4" />
+<text x="885.5" y="239.8" font-size="13" text-anchor="middle" fill="#16324a" font-weight="550">边</text>
+<text x="885.5" y="255.2" font-size="13" text-anchor="middle" fill="#16324a" font-weight="550">柜</text>
+<rect x="939.5" y="230" width="81" height="108" fill="#e5f4ef" stroke="#006d67" stroke-width="1.6" rx="8" />
+<path d="M942.4 234.1 L1017.6 234.1" stroke="#006d67" stroke-width="4" />
+<text x="980" y="290" font-size="17" text-anchor="middle" fill="#16324a" font-weight="600">冻存柜</text>
+<circle cx="899" cy="311" r="19" fill="#e5f4ef" stroke="#006d67" stroke-width="1.6"/>
+<text x="899" y="316.3" font-size="15" text-anchor="middle" fill="#006d67" font-weight="600">罐</text>
+<rect x="939.5" y="421.7" width="81" height="48.6" fill="#e5f4ef" stroke="#006d67" stroke-width="1.4" rx="2" />
+<text x="980" y="451.6" font-size="16" text-anchor="middle" fill="#006d67" font-weight="600">小台</text>
+<rect x="1120.4" y="203" width="43.2" height="27" fill="#e5f4ef" stroke="#006d67" stroke-width="1.4" rx="2" />
+<text x="1142" y="221.1" font-size="13" text-anchor="middle" fill="#006d67" font-weight="600">推车</text>
+<rect x="963.8" y="473" width="59.4" height="81" fill="#516b7e" stroke="#16324a" stroke-width="1.2" rx="1" />
+<text x="993.5" y="519.5" font-size="17" text-anchor="middle" fill="#ffffff" font-weight="600">白柱</text>
+<rect x="842.3" y="581" width="86.4" height="162" fill="#e5f4ef" stroke="#006d67" stroke-width="1.8" rx="0" />
+<path d="M845 736.5 L926 736.5" stroke="#006d67" stroke-width="1.25" />
+<path d="M845 694.4 L926 694.4" stroke="#006d67" stroke-width="1.25" />
+<path d="M845 629.6 L926 629.6" stroke="#006d67" stroke-width="1.25" />
+<path d="M845 587.5 L926 587.5" stroke="#006d67" stroke-width="1.25" />
+<text x="885.5" y="668.7" font-size="19" text-anchor="middle" fill="#006d67" font-weight="700">空架</text>
+<rect x="1090.7" y="243.5" width="75.6" height="270" fill="#e5f4ef" stroke="#006d67" stroke-width="2.2" rx="3" />
+<rect x="1144.4" y="492.2" width="11.3" height="15.7" fill="#006d67" stroke="none" stroke-width="1" rx="0" />
+<rect x="1136.6" y="464" width="21.6" height="18" fill="#006d67" stroke="none" stroke-width="1" rx="0" />
+<rect x="1154" y="250.5" width="8.4" height="7.6" fill="#006d67" stroke="none" stroke-width="1" rx="0" />
+<rect x="1117.4" y="339.4" width="43.8" height="78.3" fill="#ffffff" stroke="#006d67" stroke-width="1.6" rx="3" />
+<text x="1139.3" y="354.1" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">时</text>
+<text x="1139.3" y="368.4" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">空</text>
+<text x="1139.3" y="382.7" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">一</text>
+<text x="1139.3" y="397" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">体</text>
+<text x="1139.3" y="411.3" font-size="12" text-anchor="middle" fill="#16324a" font-weight="550">机</text>
+<path d="M1158.2 414.1 L1158.2 342.9" stroke="#006d67" stroke-width="3" />
+<path d="M1090.7 378.5 L1117.4 378.5" stroke="#9d450f" stroke-width="1.7" stroke-dasharray="5 3"/>
+<text x="1108" y="459.4" font-size="16" text-anchor="middle" fill="#006d67" font-weight="550">拼</text>
+<text x="1108" y="478.4" font-size="16" text-anchor="middle" fill="#006d67" font-weight="550">桌</text>
+<rect x="974.2" y="617.8" width="256.9" height="225.1" fill="#f1f6fb" stroke="#205881" stroke-width="1.6" rx="0" stroke-dasharray="7 4"/>
+<rect x="980" y="682" width="65.9" height="94.5" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1047.5" y="625.3" width="59.4" height="48.6" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="978.9" y="625.8" width="62.1" height="50.2" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1055.1" y="783" width="65.9" height="51.3" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1171.2" y="622" width="45.4" height="61" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1160.9" y="751.6" width="62.1" height="41.6" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1113.9" y="621.5" width="51.3" height="61" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1148.5" y="690.6" width="72.9" height="55.1" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1158.7" y="800.8" width="65.5" height="32.4" fill="#ddebf6" stroke="#749ab6" stroke-width="1.2" rx="2" />
+<rect x="1060.7" y="713.4" width="84" height="34" fill="#ffffff" stroke="#205881" stroke-width="1" rx="5" />
+<text x="1102.7" y="737.7" font-size="21" text-anchor="middle" fill="#205881" font-weight="700">T20</text>
+<path d="M974.2 842.9 L1231.1 842.9" stroke="#205881" stroke-width="3.6" />
+<path d="M1231.1 842.9 L1231.1 617.8" stroke="#205881" stroke-width="3.6" />
+<rect x="809.9" y="842.4" width="48.6" height="32.4" fill="#c2dded" stroke="#80abcd" stroke-width="1" rx="0" />
+<rect x="737" y="176" width="540" height="702" fill="none" stroke="#16324a" stroke-width="3" rx="0" />
+<path d="M753.2 878 L861.2 878" stroke="#ffffff" stroke-width="4" />
+<path d="M753.2 878 L861.2 878" stroke="#006d67" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="807.2" y="909.3" font-size="18" text-anchor="middle" fill="#006d67" font-weight="650">↑ 入口</text>
+<text x="1277" y="909" font-size="17" text-anchor="end" fill="#587180" font-weight="500">保留双桌与空架</text>
+<text x="737" y="953.7" font-size="19" text-anchor="start" fill="#006d67" font-weight="550">T20 逆时针转 90°，后排柜面朝南。</text>
+<path d="M38 979 L1302 979" stroke="#b9ced7" stroke-width="1.5" />
+<text x="47" y="1019.7" font-size="19" text-anchor="start" fill="#16324a" font-weight="650">位置变化</text>
+<text x="160" y="1019.7" font-size="19" text-anchor="start" fill="#587180" font-weight="500">空架向中柱靠近，拼桌向中柱和 T20 靠近。保留时空一体机，补入柱南小台与桌端推车。</text>
+<text x="47" y="1061.7" font-size="19" text-anchor="start" fill="#16324a" font-weight="650">复核范围</text>
+<text x="160" y="1061.7" font-size="19" text-anchor="start" fill="#587180" font-weight="500">公开比例示意。桌缝与机脚关系待核，绘生整机及拆桌方案未纳入本图。</text>
+</g>
+</svg>
