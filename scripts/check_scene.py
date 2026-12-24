@@ -13,6 +13,7 @@ STANDALONE = {
     "E02B_Huisheng.blend": "E02B_HUISHENG_STATION",
     "E14_G99.blend": "E14_DNBSEQ_G99",
     "E15_E25.blend": "E15_DNBSEQ_E25",
+    "E16.blend": "E16_MOBILE",
 }
 # v1.0 inherits the v1 grid. T7 takes the original rack's pose.
 # Root X, Y and heading in degrees.
@@ -47,14 +48,18 @@ def check_links():
         assert path.stem not in excluded and not path.is_relative_to(ROOT / "standalone"), lib.name
         files.add(path)
     independent = {ROOT / "standalone" / name for name in STANDALONE}
-    expected = set(ROOT.rglob("*.blend")) - independent
+    demo = ROOT / "E16-panels.blend"
+    assert demo.is_file() and demo not in files, "Expected separate E16 demo"
+    expected = set(ROOT.rglob("*.blend")) - independent - {demo}
     assert len(files) == 15 and files == expected, ("Check scene dependencies", files ^ expected)
     # Inspect the file catalogues only. Do not append anything to the assembly.
     for path in sorted(independent):
         assert path.is_file(), ("Missing standalone model", path.name)
         with data.libraries.load(str(path), link=False) as (source, _):
             assert STANDALONE[path.name] in source.collections, path.name
-    print("PASS", len(files), "scene files,", len(independent), "standalone models, relative links intact")
+    with data.libraries.load(str(demo), link=False) as (source, _):
+        assert "E16_MOBILE" in source.collections and source.scenes and source.actions
+    print("PASS", len(files), "scene files,", len(independent), "standalone models, one separate demo, relative links intact")
 
 
 def world_boxes():

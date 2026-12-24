@@ -81,3 +81,14 @@ Thumbs.db
 
 # Public preview rendered from the demonstration file
 !/docs/overview.jpg
+# Published E16 demo only
+!/docs/E16/hero.jpg
+!/docs/E16/detail.jpg
+!/docs/E16/back.jpg
+!/docs/E16/E01-wide.jpg
+!/docs/E16/E01-hover.jpg
+!/docs/E16/E02A-wide.jpg
+!/docs/E16/E02A-hover.jpg
+!/docs/E16/E05-wide.jpg
+!/docs/E16/E05-hover.jpg
+!/docs/E16/E16-panels.mp4
