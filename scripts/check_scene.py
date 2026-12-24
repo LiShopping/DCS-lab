@@ -19,7 +19,7 @@ STANDALONE = {
 # Some origins, including T20's, are offset from their geometry centres.
 POSES = {
     "E13": (2.75, 4.00, 90), "E06": (6.75, 2.75, 90),
-    "P": (4.75, 6.75, 90), "SIDE": (4.50, 8.00, 0), "CART": (7.50, 12.25, 0),
+    "P": (4.75, 6.75, 90), "SIDE": (4.50, 8.00, 0),
     "E03": (1.50, 11.75, 180), "A01": (2.75, 11.75, 180),
     "E04": (3.00, 10.50, 180), "E05": (4.50, 11.00, 180),
     "BENCH": (7.25, 9.25, 90), "E09": (7.65, 7.00, 90), "E10": (7.60, 7.50, 90),
@@ -36,7 +36,7 @@ def check_links():
     assert not data.texts and not data.movieclips and not data.sounds
     assert not any(i.packed_file or i.filepath for i in data.images)
     assert not any(obj.is_missing for obj in data.objects)
-    excluded = {name.split("_")[0] for name in STANDALONE} | {"BENCH_B"}
+    excluded = {name.split("_")[0] for name in STANDALONE} | {"BENCH_B", "CART"}
     assert not any(obj.get("ID") in excluded for obj in data.objects)
     assert not any(name in data.collections for name in STANDALONE.values())
     files = {master}
@@ -100,7 +100,7 @@ def check_current_scene():
         assert all(c.hide_render and c.hide_viewport for c in hidden.users_collection), key
     t7 = roots["E13"]
     assert t7.instance_type == "COLLECTION" and t7.instance_collection.name == "E13_DNBSEQ_T7"
-    assert t7.instance_collection.library.filepath == "//equipment/E13.blend"
+    assert Path(bpy.path.abspath(t7.instance_collection.library.filepath)).resolve() == ROOT / "equipment" / "E13.blend"
     assert np.allclose(t7.matrix_world.to_scale(), (1, 1, 1), atol=EPS, rtol=0)
     assert not t7.hide_get() and all(not c.hide_render for c in t7.users_collection)
     for key, (x, y, yaw) in POSES.items():
@@ -112,7 +112,7 @@ def check_current_scene():
         assert abs((angle - yaw + 180) % 360 - 180) < .01, key
     assert all(roots[k].parent == roots["BENCH"] for k in DESK)
     assert roots["A01"].parent == roots["E03"] and roots["E04"].parent == roots["E05"]
-    print("PASS", VIEW, "v1.0 poses and parents, T7 visible, rack and E02A hidden")
+    print("PASS", VIEW, "v1.0 poses and parents, T7 visible, side table retained, cart absent, rack and E02A hidden")
 
 
 def check_layout():
