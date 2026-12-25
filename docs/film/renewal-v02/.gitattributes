@@ -1,0 +1,5 @@
+renewal-v02.zip binary
+*.jpg binary
+*.js text eol=lf
+*.cjs text eol=lf
+stage.html.in text eol=lf
