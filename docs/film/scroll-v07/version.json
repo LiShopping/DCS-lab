@@ -1,0 +1,248 @@
+{
+  "version": "v07",
+  "date": "2026-12-26",
+  "output": {
+    "bytes": 115532978,
+    "sha256": "8e738dd57bc77036b9ff3d83018fb03c692263e98e64726a029eef784b977283"
+  },
+  "main": [
+    {
+      "step": 1,
+      "title": "自进化干湿闭环装备"
+    },
+    {
+      "step": 2,
+      "title": "生命状态的不同维度"
+    },
+    {
+      "step": 3,
+      "title": "验证优先级"
+    },
+    {
+      "step": 4,
+      "title": "AI 正在加速生命科学研究跃迁"
+    },
+    {
+      "step": 5,
+      "title": "扰动与细胞响应"
+    },
+    {
+      "step": 6,
+      "title": "时空细胞模型迭代进步需要高质量扰动数据"
+    },
+    {
+      "step": 7,
+      "title": "统一管理与模型学习"
+    },
+    {
+      "step": 8,
+      "title": "为时空细胞模型设计标准化数据获取流程"
+    },
+    {
+      "step": 9,
+      "title": "标准化数据生产流程难点"
+    },
+    {
+      "step": 10,
+      "title": "自有数据与时空细胞基座模型"
+    },
+    {
+      "step": 11,
+      "title": "时空细胞基座模型参与的逆熵预测"
+    },
+    {
+      "step": 12,
+      "title": "候选靶点需要真实验证"
+    },
+    {
+      "step": 13,
+      "title": "用干湿闭环装备串起预测、验证与回流"
+    },
+    {
+      "step": 14,
+      "title": "实测结果回流与有效物质筛选"
+    },
+    {
+      "step": 15,
+      "title": "建立生态，持续迭代升级时空细胞模型"
+    }
+  ],
+  "statement": "充分利用 BGI 在众多科学方向的数据积累优势，用大量自有时空组学数据训练基座模型，成为细胞模型的领跑者。",
+  "lab": {
+    "size": [
+      960,
+      540
+    ],
+    "fps": 24,
+    "frames": 2927,
+    "frameOrigin": 0,
+    "stops": [
+      {
+        "step": 16,
+        "f": 0,
+        "title": "杭州华大研究院·DCS实验室",
+        "line": "自进化干湿闭环，",
+        "accent": "如何落地？",
+        "layout": "space",
+        "tone": "entry"
+      },
+      {
+        "step": 17,
+        "f": 686,
+        "title": "白发转黑发",
+        "nav": "白发转黑发 · 筛选候选药物",
+        "label": "在研案例",
+        "line": "围绕这些靶点，先筛出一批候选药物",
+        "accent": "哪些值得优先验证？",
+        "layout": "case"
+      },
+      {
+        "step": 18,
+        "f": 858,
+        "title": "设计通量",
+        "label": "本次演示 1 块板",
+        "line": "每轮 10 块板",
+        "accent": "约 180 种药物",
+        "layout": "capacity"
+      },
+      {
+        "step": 19,
+        "f": 1255,
+        "title": "模拟成像",
+        "line": "记录细胞生长，观察",
+        "accent": "表型变化"
+      },
+      {
+        "step": 20,
+        "f": 1740,
+        "title": "单板示意",
+        "line": "",
+        "accent": "",
+        "tone": "mint"
+      },
+      {
+        "step": 21,
+        "f": 2045,
+        "cutAfter": 2047,
+        "title": "AGI 机器人接板",
+        "line": "由AGI将细胞传送",
+        "accent": "后续建库模块"
+      },
+      {
+        "step": 22,
+        "f": 2295,
+        "title": "建库结果",
+        "line": "",
+        "accent": ""
+      },
+      {
+        "step": 23,
+        "f": 2466,
+        "title": "测序数据回流",
+        "line": "数据重新整合后汇入",
+        "accent": "时空细胞模型"
+      },
+      {
+        "step": 24,
+        "f": 2685,
+        "title": "白发转黑发 · 复验优先级",
+        "line": "结合表型变化与测序结果，",
+        "accent": "模型更新候选药物的复验顺序",
+        "tone": "mint"
+      },
+      {
+        "step": 25,
+        "f": 2917,
+        "title": "DCS 实验室 · 规划全景",
+        "line": "数据在干湿间循环，",
+        "accent": "模型在验证中进化。",
+        "layout": "space",
+        "tone": "end"
+      }
+    ],
+    "shortcuts": {
+      "plate": 1630,
+      "handoff": 1919
+    },
+    "location": {
+      "suffix": "（干湿闭环落地升级中）",
+      "start": 336,
+      "full": 353,
+      "fade": 516,
+      "end": 540
+    },
+    "screen": {
+      "visibleFrames": [
+        [
+          463,
+          763
+        ],
+        [
+          2283,
+          2304
+        ],
+        [
+          2455,
+          2808
+        ],
+        [
+          2863,
+          2926
+        ]
+      ],
+      "lights": [
+        {
+          "step": "05",
+          "label": "培养",
+          "color": "#5fdfff",
+          "sample": 671
+        },
+        {
+          "step": "06",
+          "label": "扰动",
+          "color": "#b683ff",
+          "sample": 706
+        },
+        {
+          "step": "07",
+          "label": "测序",
+          "color": "#5cf2d2",
+          "sample": 2295
+        },
+        {
+          "step": "08",
+          "label": "回流",
+          "color": "#ffa2ca",
+          "sample": 2466
+        }
+      ]
+    },
+    "station": {
+      "frame": 858,
+      "asset": "E02B",
+      "modules": 8,
+      "caption": "建立了复杂的药物组合自动化配药工作站"
+    }
+  },
+  "source": {
+    "build.cjs": "b40e45cfc20cc15d5651de583fede500c6331b7052c47064254983e79c263937",
+    "camera.js": "a6763504e00ff4c22c247aa69b0fd862bfd7b776aa1f46b7fdbaf3fed9f15941",
+    "cell.js": "0e9d7f01349c0fca1bde900e82a11651f23518258ac9c8a0669b93248ea2f756",
+    "dive.js": "87ddf01404dffb9c7da43d2649858af67136adf57f8e5557e276723b5961c962",
+    "ecosystem.js": "4c30fc5e840068b8599814a1efc338f6ba5537d50572c457d2252dda91c028b4",
+    "inspect.cjs": "ac18f4f6c5fefc9fc2e60569434197e77d09bad06b816c30119c151af9e17d80",
+    "lab.css": "902ea0fd656c75d63f2f6af8c2332a1889d99b6946089d37ef16ab2bd798b447",
+    "lab.js": "dbe49d539b2f755d522d9a13862393abe7f9c922030d33ddb83f1d9467ebe1d0",
+    "stage.html.in": "dbf591dcffcea29746cd7f13b76ff3144611edf938b5b19941465899dcdb4d18",
+    "stops.json": "c455358a197db32a95978f2b432037326b54b034680b11ceeaa670baa16563e4",
+    "story.js": "7ea197785f674a812b60dacf1c09bfc6b2f9a9348a4bcc1c2668738b827ec470"
+  },
+  "localInputs": {
+    "干湿闭环_滚动样片_v06_文字修订/自进化干湿闭环装备.html": "244279e0d415805d434aecc65945aead2330d77b7587785f4e2303560f5fecbd",
+    "EZY_实验室焕新预演_05_文字修订/干湿闭环装备_漫游05.mp4": "7e92e8c88ef0aec78b78026c22e3d045e8345d8cd55b6bf9df1933873c4e55da",
+    "EZY_实验室联动_v07/station/station.png": "7b57e24b7563f4fdd6e911d71cdfdc19878baaa3397907181a2274f770389346",
+    "EZY_实验室联动_v07/station/READY.json": "679d96b6f8ca52a773e53cfad8177305d94295d06cbc2a3db87d062ad892b1a4",
+    "EZY_实验室联动_v07/ring/ring.js": "6327e3c7b81dc371e8b443a7952f67a1427ae6c06e1771f41dac0f139a79043a",
+    "EZY_实验室联动_v07/ring/READY.json": "afc1a81c5aaa94f16bce5e399d84f864af614a3d701cbb22c981c06d35538791"
+  }
+}
