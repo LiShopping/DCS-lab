@@ -1,0 +1,5 @@
+# Preserve the tested offline file byte for byte.
+scroll-v04.html -text whitespace=cr-at-eol
+transition.png binary
+ecosystem.png binary
+README.md text eol=lf
