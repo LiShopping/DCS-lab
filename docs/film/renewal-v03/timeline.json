@@ -1,0 +1,275 @@
+{
+  "version": "renewal-v03",
+  "format": {
+    "fps": 24,
+    "size": [
+      960,
+      540
+    ],
+    "frames": 2056,
+    "audio": false,
+    "first_frame": 0,
+    "timecode": "MM:SS:FF",
+    "out_exclusive": "01:25:16"
+  },
+  "sha256": {
+    "mp4": "4717ecff7caf9c0b7fca28a93771c20e66f485edae9118df662ac031779f7a87",
+    "html": "4af51fa6eed7c65ebf66b860287e1d833c55a01e0b0bd4eb952c7ffd114e4218"
+  },
+  "edit": [
+    {
+      "source": "tour02",
+      "start_in_source": 0,
+      "start_in_film": 0,
+      "frames": 803
+    },
+    {
+      "source": "push",
+      "start_in_source": 0,
+      "start_in_film": 803,
+      "frames": 84
+    },
+    {
+      "source": "interior02",
+      "start_in_source": 0,
+      "start_in_film": 887,
+      "frames": 864
+    },
+    {
+      "source": "pull",
+      "start_in_source": 0,
+      "start_in_film": 1751,
+      "frames": 88
+    },
+    {
+      "source": "tour02",
+      "start_in_source": 803,
+      "start_in_film": 1839,
+      "frames": 217
+    }
+  ],
+  "shots": [
+    {
+      "shot": "01",
+      "title": "旧版俯视",
+      "tc_in": "00:00:00",
+      "tc_out_exclusive": "00:05:17",
+      "start_frame": 0,
+      "frames": 137
+    },
+    {
+      "shot": "02",
+      "title": "北门入场",
+      "tc_in": "00:05:17",
+      "tc_out_exclusive": "00:12:01",
+      "start_frame": 137,
+      "frames": 152
+    },
+    {
+      "shot": "03",
+      "title": "绕柱焕新",
+      "tc_in": "00:12:01",
+      "tc_out_exclusive": "00:22:23",
+      "start_frame": 289,
+      "frames": 262
+    },
+    {
+      "shot": "04",
+      "title": "测序展台与环屏",
+      "tc_in": "00:22:23",
+      "tc_out_exclusive": "00:26:05",
+      "start_frame": 551,
+      "frames": 78
+    },
+    {
+      "shot": "05",
+      "title": "靠近第一排",
+      "tc_in": "00:26:05",
+      "tc_out_exclusive": "00:31:18",
+      "start_frame": 629,
+      "frames": 133
+    },
+    {
+      "shot": "06",
+      "title": "装备正面停留",
+      "tc_in": "00:31:18",
+      "tc_out_exclusive": "00:33:11",
+      "start_frame": 762,
+      "frames": 41
+    },
+    {
+      "shot": "07",
+      "title": "推入柜窗",
+      "tc_in": "00:33:11",
+      "tc_out_exclusive": "00:36:23",
+      "start_frame": 803,
+      "frames": 84
+    },
+    {
+      "shot": "08",
+      "title": "工作区全景",
+      "tc_in": "00:36:23",
+      "tc_out_exclusive": "00:38:19",
+      "start_frame": 887,
+      "frames": 44
+    },
+    {
+      "shot": "09",
+      "title": "跟随 H01",
+      "tc_in": "00:38:19",
+      "tc_out_exclusive": "00:45:03",
+      "start_frame": 931,
+      "frames": 152
+    },
+    {
+      "shot": "10",
+      "title": "培养箱剖视",
+      "tc_in": "00:45:03",
+      "tc_out_exclusive": "00:47:12",
+      "start_frame": 1083,
+      "frames": 57
+    },
+    {
+      "shot": "11",
+      "title": "模拟成像",
+      "tc_in": "00:47:12",
+      "tc_out_exclusive": "00:50:00",
+      "start_frame": 1140,
+      "frames": 60
+    },
+    {
+      "shot": "12",
+      "title": "回到取板位",
+      "tc_in": "00:50:00",
+      "tc_out_exclusive": "00:53:23",
+      "start_frame": 1200,
+      "frames": 95
+    },
+    {
+      "shot": "13",
+      "title": "处理工位",
+      "tc_in": "00:53:23",
+      "tc_out_exclusive": "00:58:09",
+      "start_frame": 1295,
+      "frames": 106
+    },
+    {
+      "shot": "14",
+      "title": "左臂动作",
+      "tc_in": "00:58:09",
+      "tc_out_exclusive": "01:04:04",
+      "start_frame": 1401,
+      "frames": 139
+    },
+    {
+      "shot": "15",
+      "title": "加药示意",
+      "tc_in": "01:04:04",
+      "tc_out_exclusive": "01:06:17",
+      "start_frame": 1540,
+      "frames": 61
+    },
+    {
+      "shot": "16",
+      "title": "回箱",
+      "tc_in": "01:06:17",
+      "tc_out_exclusive": "01:12:23",
+      "start_frame": 1601,
+      "frames": 150
+    },
+    {
+      "shot": "17",
+      "title": "拉回柜外",
+      "tc_in": "01:12:23",
+      "tc_out_exclusive": "01:16:15",
+      "start_frame": 1751,
+      "frames": 88
+    },
+    {
+      "shot": "18",
+      "title": "返回正面",
+      "tc_in": "01:16:15",
+      "tc_out_exclusive": "01:17:08",
+      "start_frame": 1839,
+      "frames": 17
+    },
+    {
+      "shot": "19",
+      "title": "升高拉远",
+      "tc_in": "01:17:08",
+      "tc_out_exclusive": "01:24:07",
+      "start_frame": 1856,
+      "frames": 167
+    },
+    {
+      "shot": "20",
+      "title": "新版总览",
+      "tc_in": "01:24:07",
+      "tc_out_exclusive": "01:25:16",
+      "start_frame": 2023,
+      "frames": 33
+    }
+  ],
+  "html_stops": [
+    {
+      "index": 1,
+      "title": "房间全景",
+      "mp4_frame": 0,
+      "cursor": "f000"
+    },
+    {
+      "index": 2,
+      "title": "北门入场",
+      "mp4_frame": 137,
+      "cursor": "f074"
+    },
+    {
+      "index": 3,
+      "title": "双桌与白柱",
+      "mp4_frame": 289,
+      "cursor": "f168"
+    },
+    {
+      "index": 4,
+      "title": "测序展台与环屏",
+      "mp4_frame": 551,
+      "cursor": "f296"
+    },
+    {
+      "index": 5,
+      "title": "第一排设备",
+      "mp4_frame": 629,
+      "cursor": "f326"
+    },
+    {
+      "index": 6,
+      "title": "绘生主平台",
+      "mp4_frame": 762,
+      "cursor": "f390，推入前"
+    },
+    {
+      "index": 7,
+      "title": "绘生内部",
+      "mp4_frame": 887,
+      "cursor": "机内第 0 帧"
+    },
+    {
+      "index": 8,
+      "title": "内部演示结束",
+      "mp4_frame": 1750,
+      "cursor": "机内第 863 帧"
+    },
+    {
+      "index": 9,
+      "title": "返回绘生正面",
+      "mp4_frame": 1839,
+      "cursor": "f390，退出后"
+    },
+    {
+      "index": 10,
+      "title": "西南角总览",
+      "mp4_frame": 2023,
+      "cursor": "f480"
+    }
+  ]
+}
