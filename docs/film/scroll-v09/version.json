@@ -1,0 +1,406 @@
+{
+  "version": "v09",
+  "date": "2026-12-27",
+  "output": {
+    "bytes": 124205071,
+    "sha256": "a2a58f32fc1f8753658131b5ca0fdc0ef47e8b604ac3c48dba29b9a29511feea"
+  },
+  "baseline": {
+    "version": "v08",
+    "commit": "8395ba20c2c3a8dc2349aa4422c41605742ff6be",
+    "sha256": "f568840f4cdfa78492cc4b06f4f54a8f0b8db167d991a39efd8c83610f192f55",
+    "embeddedMovie": "bb9c60179244c76aa475b03f0e9c15a0a81f77002b341018aac9392919b54adb"
+  },
+  "totalStops": 32,
+  "main": [
+    {
+      "step": 1,
+      "title": "自进化干湿闭环装备"
+    },
+    {
+      "step": 2,
+      "title": "生命状态的不同维度"
+    },
+    {
+      "step": 3,
+      "title": "验证优先级"
+    },
+    {
+      "step": 4,
+      "title": "AI 正在加速生命科学研究跃迁"
+    },
+    {
+      "step": 5,
+      "title": "扰动与细胞响应"
+    },
+    {
+      "step": 6,
+      "title": "时空细胞模型迭代进步需要高质量扰动数据"
+    },
+    {
+      "step": 7,
+      "title": "统一管理与模型学习"
+    },
+    {
+      "step": 8,
+      "title": "为时空细胞模型设计标准化数据获取流程"
+    },
+    {
+      "step": 9,
+      "title": "标准化数据生产流程难点"
+    },
+    {
+      "step": 10,
+      "title": "自有数据与时空细胞基座模型"
+    },
+    {
+      "step": 11,
+      "title": "时空细胞基座模型参与的逆熵预测"
+    },
+    {
+      "step": 12,
+      "title": "候选靶点需要真实验证"
+    },
+    {
+      "step": 13,
+      "title": "用干湿闭环装备串起预测、验证与回流"
+    },
+    {
+      "step": 14,
+      "title": "实测结果回流与有效物质筛选"
+    },
+    {
+      "step": 15,
+      "title": "建立生态，持续迭代升级时空细胞模型"
+    }
+  ],
+  "statement": "充分利用 BGI 在众多科学方向的数据积累优势，用大量自有时空组学数据训练基座模型，成为细胞模型的领跑者。",
+  "lab": {
+    "size": [
+      960,
+      540
+    ],
+    "fps": 24,
+    "frames": 2927,
+    "frameOrigin": 0,
+    "stops": [
+      {
+        "step": 16,
+        "f": 0,
+        "title": "杭州华大研究院·DCS实验室",
+        "line": "自进化干湿闭环，",
+        "accent": "如何落地？",
+        "layout": "space",
+        "tone": "entry"
+      },
+      {
+        "step": 17,
+        "f": 288,
+        "title": "西侧走廊 · 实验室现状",
+        "line": "",
+        "accent": "",
+        "layout": "west"
+      },
+      {
+        "step": 18,
+        "f": 686,
+        "title": "白发转黑发",
+        "nav": "白发转黑发 · 筛选候选药物",
+        "label": "在研案例",
+        "line": "围绕这些靶点，先筛出一批候选药物",
+        "accent": "哪些值得优先验证？",
+        "layout": "case"
+      },
+      {
+        "step": 19,
+        "f": 858,
+        "title": "设计通量",
+        "label": "本次演示 1 块板",
+        "line": "每轮 10 块板",
+        "accent": "约 180 种药物",
+        "layout": "capacity"
+      },
+      {
+        "step": 20,
+        "f": 1255,
+        "title": "模拟成像",
+        "line": "记录细胞生长，观察",
+        "accent": "表型变化"
+      },
+      {
+        "step": 21,
+        "f": 1740,
+        "title": "单板示意",
+        "line": "",
+        "accent": "",
+        "tone": "mint"
+      },
+      {
+        "step": 22,
+        "f": 2045,
+        "cutAfter": 2047,
+        "title": "AGI 机器人接板",
+        "line": "由AGI将细胞传送",
+        "accent": "后续建库模块"
+      },
+      {
+        "step": 23,
+        "f": 2295,
+        "title": "建库结果",
+        "line": "",
+        "accent": ""
+      },
+      {
+        "step": 24,
+        "f": 2466,
+        "title": "测序数据回流",
+        "line": "数据重新整合后汇入",
+        "accent": "时空细胞模型"
+      },
+      {
+        "step": 25,
+        "f": 2685,
+        "title": "白发转黑发 · 复验优先级",
+        "line": "结合表型变化与测序结果，",
+        "accent": "模型更新候选药物的复验顺序",
+        "tone": "mint"
+      },
+      {
+        "step": 26,
+        "f": 2917,
+        "title": "DCS 实验室 · 规划全景",
+        "line": "数据在干湿间循环，",
+        "accent": "模型在验证中进化。",
+        "layout": "space",
+        "tone": "end"
+      }
+    ],
+    "shortcuts": {
+      "plate": 1630,
+      "handoff": 1919
+    },
+    "location": {
+      "suffix": "（干湿闭环落地升级中）",
+      "start": 435,
+      "full": 452,
+      "fade": 536,
+      "end": 558
+    },
+    "screen": {
+      "visibleFrames": [
+        [
+          463,
+          763
+        ],
+        [
+          2283,
+          2304
+        ],
+        [
+          2455,
+          2808
+        ],
+        [
+          2863,
+          2926
+        ]
+      ],
+      "lights": [
+        {
+          "step": "05",
+          "label": "培养",
+          "color": "#5fdfff",
+          "sample": 671
+        },
+        {
+          "step": "06",
+          "label": "扰动",
+          "color": "#b683ff",
+          "sample": 706
+        },
+        {
+          "step": "07",
+          "label": "测序",
+          "color": "#5cf2d2",
+          "sample": 2295
+        },
+        {
+          "step": "08",
+          "label": "回流",
+          "color": "#ffa2ca",
+          "sample": 2466
+        }
+      ],
+      "fixedProjection": {
+        "from": 441,
+        "through": 550,
+        "at": 551
+      }
+    },
+    "station": {
+      "frame": 858,
+      "asset": "E02B",
+      "modules": 8,
+      "caption": "建立了复杂的药物组合自动化配药工作站"
+    },
+    "entry": {
+      "fixedHeadingFrom": 182,
+      "firstInside": 257,
+      "stationaryFrom": 272,
+      "wait": 288,
+      "absorb": [
+        304,
+        405
+      ],
+      "screen": [
+        360,
+        442
+      ],
+      "reveal": [
+        443,
+        537
+      ],
+      "settle": [
+        538,
+        550
+      ],
+      "resumeOriginal": 551,
+      "firstCase": 686
+    },
+    "originalUnchanged": [
+      [
+        0,
+        0
+      ],
+      [
+        551,
+        2926
+      ]
+    ]
+  },
+  "extension": [
+    {
+      "step": 27,
+      "title": "配药与培养观测如何协同？",
+      "secondsFromPrevious": 4.3,
+      "slides": [
+        12,
+        18
+      ]
+    },
+    {
+      "step": 28,
+      "title": "培养、加药与成像一体化",
+      "secondsFromPrevious": 3.85,
+      "slides": [
+        13,
+        14
+      ]
+    },
+    {
+      "step": 29,
+      "title": "阵列微结构孔板上的类器官培养",
+      "secondsFromPrevious": 3.65,
+      "slides": [
+        14,
+        15
+      ]
+    },
+    {
+      "step": 30,
+      "title": "人源与鼠源类器官培养实例",
+      "secondsFromPrevious": 3.35,
+      "slides": [
+        16
+      ]
+    },
+    {
+      "step": 31,
+      "title": "类器官的形态与荧光成像",
+      "secondsFromPrevious": 3.7,
+      "slides": [
+        17
+      ]
+    },
+    {
+      "step": 32,
+      "title": "扰动筛选的三种读出方案",
+      "secondsFromPrevious": 10.6,
+      "slides": [
+        21
+      ]
+    }
+  ],
+  "readout": {
+    "step": 32,
+    "stops": 1,
+    "layout": "三路同屏，三条 cDNA 路径分别连接同一台测序仪，数据回到时空细胞模型",
+    "columns": [
+      "高通量 Bulk 3′ RNA-seq",
+      "Stereo-Cell × NHS-MTZ",
+      "DNBelab C6"
+    ],
+    "transitionFraction": 0.19
+  },
+  "shortcuts": {
+    "Shift+End": 26,
+    "End": 32
+  },
+  "inputs": {
+    "干湿闭环_滚动样片_v08/自进化干湿闭环装备.html": "f568840f4cdfa78492cc4b06f4f54a8f0b8db167d991a39efd8c83610f192f55",
+    "干湿闭环_滚动样片_v08/READY.json": "08e62110a050eaa86267fdec3ca2b622275f3f95da675fcbabd38aa97309f1ea",
+    "干湿闭环_滚动样片_v08/制作/stops.json": "004acbf44fd4cd41ecdf922c63eb100256d59c114adb5a6ccd98ff19510454cd",
+    "干湿闭环_滚动样片_v08/制作/cell.js": "0e9d7f01349c0fca1bde900e82a11651f23518258ac9c8a0669b93248ea2f756",
+    "干湿闭环_滚动样片_v08/制作/dive.js": "87ddf01404dffb9c7da43d2649858af67136adf57f8e5557e276723b5961c962",
+    "干湿闭环_滚动样片_v08/制作/ecosystem.js": "4c30fc5e840068b8599814a1efc338f6ba5537d50572c457d2252dda91c028b4",
+    "干湿闭环_滚动样片_v08/制作/story.js": "7ea197785f674a812b60dacf1c09bfc6b2f9a9348a4bcc1c2668738b827ec470",
+    "干湿闭环_滚动样片_v08/制作/lab.css": "a646973c12ce26c6a257c9f254f93991339ae324ee100bc5640f43d666ac49a3",
+    "干湿闭环_滚动样片_v09/制作/build.cjs": "3765afd64990f9c254742b539000cd198bffa58067b15718c86d9132327b33aa",
+    "干湿闭环_滚动样片_v09/制作/camera.js": "868f1d2a1434011289950c60e44898863fdc9e92ee01d2ed8d08dad8aeb7a0cb",
+    "干湿闭环_滚动样片_v09/制作/cell.js": "0e9d7f01349c0fca1bde900e82a11651f23518258ac9c8a0669b93248ea2f756",
+    "干湿闭环_滚动样片_v09/制作/dive.js": "87ddf01404dffb9c7da43d2649858af67136adf57f8e5557e276723b5961c962",
+    "干湿闭环_滚动样片_v09/制作/ecosystem.js": "4c30fc5e840068b8599814a1efc338f6ba5537d50572c457d2252dda91c028b4",
+    "干湿闭环_滚动样片_v09/制作/exhibit.js": "b0b52ec1b712978d83b0b4108f09a6125f1d457ba31f1c094e1fa1d918cd2a6b",
+    "干湿闭环_滚动样片_v09/制作/inspect.cjs": "ac18f4f6c5fefc9fc2e60569434197e77d09bad06b816c30119c151af9e17d80",
+    "干湿闭环_滚动样片_v09/制作/lab.css": "a646973c12ce26c6a257c9f254f93991339ae324ee100bc5640f43d666ac49a3",
+    "干湿闭环_滚动样片_v09/制作/lab.js": "282c7e0160ef593e8c0d415031597237e94d7e26927a8fa61995c0a466489267",
+    "干湿闭环_滚动样片_v09/制作/orbit.cjs": "2271b60bf0e4fbe58e792335e80d1d445443a65801c876a0c1f5e8749cfbb978",
+    "干湿闭环_滚动样片_v09/制作/stage.html.in": "59a094e9f9922f1352805c4716504959bf6d66f97fbc395e090e574a9c15d117",
+    "干湿闭环_滚动样片_v09/制作/stops.json": "004acbf44fd4cd41ecdf922c63eb100256d59c114adb5a6ccd98ff19510454cd",
+    "干湿闭环_滚动样片_v09/制作/story.js": "7ea197785f674a812b60dacf1c09bfc6b2f9a9348a4bcc1c2668738b827ec470",
+    "EZY_设备与读出_v09/product/READY.json": "0f86385ad2ae5ff98306571cec8d36128f9900c65fa2b1eb8df717bc99369195",
+    "EZY_设备与读出_v09/platform/READY.json": "1037218c81cf4367ea9e7eb866cc320a0b0f231f78c99aaf404a7f1c2fb0d133",
+    "EZY_设备与读出_v09/readout/READY.json": "59ca69a647f92dd563fc7f95db5abfefa51d1f3ee077fe5c396633e97d881cfb",
+    "EZY_设备与读出_v09/product/assets/platform.png": "117c781f76a6e9dc25d3ed71b87c5c88584bc63672e402edce027a96b7248b61",
+    "EZY_设备与读出_v09/product/assets/sequencer.png": "61ab276fd2ccab11fce22394a5c73f9586d3d93277c061cf84bc236892d81928",
+    "EZY_设备与读出_v09/product/assets/station.png": "7b57e24b7563f4fdd6e911d71cdfdc19878baaa3397907181a2274f770389346",
+    "EZY_设备与读出_v09/platform/scene.js": "19ccd16094c7aba8a88d480347053027506e4c5387475308bf1bf32a7d762407",
+    "EZY_设备与读出_v09/platform/titles.json": "88f5452f120b364eac716c0d1e541fd193de5a1e3abfc3ffccca2b04c750df52",
+    "EZY_设备与读出_v09/platform/assets/pl_array.jpg": "b0d88198df05d44304d11d3f5fc502447c3519181fef0fd1ede2896597c3dee7",
+    "EZY_设备与读出_v09/platform/assets/pl_barrier.jpg": "8a89d14ea6ef4dd8bf8dc4c79c75eb79891d25fe022eae62c8d6fab8fb55c885",
+    "EZY_设备与读出_v09/platform/assets/pl_barrier_signal.jpg": "4e067aa89a30b9097b6f512b45e903202e03ebec3bc06ff901f00a41d5fd2caf",
+    "EZY_设备与读出_v09/platform/assets/pl_breast.jpg": "1ef30f8be599af0d4ea9784b160305ae980b9b66d576aad6cedd5b8d72b1f402",
+    "EZY_设备与读出_v09/platform/assets/pl_cabin.png": "917ac84516c5343c5640abe0dfcf8e390fbcc06066114f236ec5cc2ae823008f",
+    "EZY_设备与读出_v09/platform/assets/pl_colon.jpg": "1b05f871ebae35527377a31d91e183ec0fcc77c034defbf177d6dc27f70888ae",
+    "EZY_设备与读出_v09/platform/assets/pl_example1.png": "9a252aecee041074b60a2de8aeea9b1960d7cb38bcd2814573db2d16376e06c7",
+    "EZY_设备与读出_v09/platform/assets/pl_example2.png": "ecc726bd91ebc4c9694688c549168f40c4d03df581e2fea4938b97b90f489d6f",
+    "EZY_设备与读出_v09/platform/assets/pl_example3.png": "150606058fa8c84d060892bd9e98de92a7bc2d8d33b8e9025bd59b55b11a7541",
+    "EZY_设备与读出_v09/platform/assets/pl_kidney.png": "cc57b74a8f8eaa552bb5278c14b6869644fa0bbdd1edb6ad024f76445368a3a8",
+    "EZY_设备与读出_v09/platform/assets/pl_kidney_form.png": "088b689727a20e23377d6d30a353e538f5577b2b79ef97443847fb811d2f0c4b",
+    "EZY_设备与读出_v09/platform/assets/pl_kidney_signal.png": "a3d1c0f4187e8581c139b0bd559b5fa4374d0ba422ac9f543b434b5d30481592",
+    "EZY_设备与读出_v09/platform/assets/pl_lung.jpg": "be8fdb16be6539b7bd5907740583b6d08fec26aa05083d5d758fe3d1213a08a2",
+    "EZY_设备与读出_v09/platform/assets/pl_melanoma.jpg": "bda5ce35ac60f793e20f4b5241bbe6d620fb8792bb5356488f56e1368d8f9560",
+    "EZY_设备与读出_v09/platform/assets/pl_plate.png": "07f3a51edb96322a6d110d5bd97086ff75dab5595b35133eb4d7dd48b26447f5",
+    "EZY_设备与读出_v09/platform/assets/pl_tendon.jpg": "bd0ef48478cc2ceec43666ecf2cc1cb5730047e75ccb61ce50c2db203e0caee4",
+    "EZY_设备与读出_v09/platform/assets/pl_tendon_signal.jpg": "a4203378f5b7e1f86fb0827211b72456f3ebe432567413d0ab3a0cb0c1d8b924",
+    "EZY_设备与读出_v09/readout/scene.js": "d3cf14daeff86b702172ba4d1a8ba02fcbbb861903023a3dc3329df4b43a1877",
+    "EZY_设备与读出_v09/readout/titles.json": "3dd5ae133ba5989aed3d77d110bf9bed6cdef71f5b9d45cffc091de161114a32",
+    "EZY_设备与读出_v09/readout/assets/ro_cell0.png": "a06b8e16bd809aae0880d7e0875456fe1a9c5cbc3cb13734499f790854a950ae",
+    "EZY_设备与读出_v09/readout/assets/ro_cell1.png": "c179eea885f13f645954179048c3da4cf99bbf2df595e83e9f02a34e988b11dc",
+    "EZY_设备与读出_v09/readout/assets/ro_cell2.png": "7f7b9e2fa206fdd07e14c574ff67fc8705c3432f96a0006aa992f434e1eb062b",
+    "EZY_设备与读出_v09/readout/assets/ro_drop.png": "e61daa14d4ba452b74da152b3923326e673755379725fcfc58030aaf6315a027",
+    "EZY_设备与读出_v09/readout/assets/ro_plate.png": "069797f44cd6abdb377488824ebe1a1ec2bc1aa155f67d80c66a6da68e717ac7",
+    "EZY_设备与读出_v09/readout/assets/ro_tube.png": "87a7fdf350f979ea646d0ee522091729edfbdddd5c034ae7510e9f22c98ca856",
+    "EZY_设备与读出_v09/platform/proof/report.json": "af8f320c1956e3e38fb36e4607825fbe9c2089e98889cfd9a08ec73da4bb86dd"
+  }
+}
