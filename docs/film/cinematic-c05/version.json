@@ -1,0 +1,263 @@
+{
+  "version": "C05",
+  "fps": 48,
+  "frames": 14953,
+  "size": [
+    1920,
+    1080
+  ],
+  "audio": false,
+  "inputs": [
+    {
+      "part": "head",
+      "frames": 4743,
+      "sha256": "96219deff7ff86ffd4d8e86d581a8f6084bbab498cde1053571fe6a0e0f3ffa0",
+      "bytes": 178825668
+    },
+    {
+      "part": "lab",
+      "frames": 6326,
+      "sha256": "f6f19c74683ef36cb9860fa29f4f355d99ee6addc2ecfcbfd3995f2b7d7ef361",
+      "bytes": 214204301
+    },
+    {
+      "part": "tail",
+      "frames": 3884,
+      "sha256": "dcc4250b0f9498da1f17ae36b4533ae6e57e7938726529ab936267a6adc3ceb9",
+      "bytes": 84798189
+    }
+  ],
+  "output": {
+    "bytes": 477831027,
+    "sha256": "83ea42d66688491e2e326d1b49712689ae0e3f0369667c3caf6ef135f3596759"
+  },
+  "tsv_sha256": "476ae299c28c1abf92b0fac5d2afe73e9c379eac1475693c9742d6a630219550",
+  "stops": [
+    {
+      "scene": 1,
+      "frame": 0,
+      "title": "自进化干湿闭环装备"
+    },
+    {
+      "scene": 2,
+      "frame": 292,
+      "title": "生命状态的不同维度"
+    },
+    {
+      "scene": 3,
+      "frame": 565,
+      "title": "如何从大量数据中挖掘潜在可转化的信息？"
+    },
+    {
+      "scene": 4,
+      "frame": 778,
+      "title": "AI 正在加速生命科学研究跃迁"
+    },
+    {
+      "scene": 5,
+      "frame": 1230,
+      "title": "如何让模型具备更强的预测性能？"
+    },
+    {
+      "scene": 6,
+      "frame": 1657,
+      "title": "时空细胞模型迭代进步需要高质量扰动数据"
+    },
+    {
+      "scene": 7,
+      "frame": 1940,
+      "title": "统一管理与模型学习"
+    },
+    {
+      "scene": 8,
+      "frame": 2228,
+      "title": "为时空细胞模型设计标准化数据获取流程"
+    },
+    {
+      "scene": 9,
+      "frame": 2480,
+      "title": "标准化数据生产流程难点"
+    },
+    {
+      "scene": 10,
+      "frame": 2838,
+      "title": "时空细胞基座模型"
+    },
+    {
+      "scene": 11,
+      "frame": 3126,
+      "title": "时空细胞基座模型参与的逆熵预测"
+    },
+    {
+      "scene": 12,
+      "frame": 3402,
+      "title": "候选靶点需要真实验证"
+    },
+    {
+      "scene": 13,
+      "frame": 3624,
+      "title": "建立干湿闭环实验体系"
+    },
+    {
+      "scene": 14,
+      "frame": 3900,
+      "title": "数据回流帮模型实现自进化"
+    },
+    {
+      "scene": 15,
+      "frame": 4258,
+      "title": "建立生态，持续迭代升级时空细胞模型"
+    },
+    {
+      "scene": 16,
+      "frame": 4743,
+      "title": "杭州华大研究院·DCS实验室"
+    },
+    {
+      "scene": 17,
+      "frame": 5287,
+      "title": "西侧走廊 · 实验室现状"
+    },
+    {
+      "scene": 18,
+      "frame": 6015,
+      "title": "在研案例与候选药物"
+    },
+    {
+      "scene": 19,
+      "frame": 6565,
+      "title": "绘生平台的分工与设计通量"
+    },
+    {
+      "scene": 20,
+      "frame": 7487,
+      "title": "同一孔位的模拟成像"
+    },
+    {
+      "scene": 21,
+      "frame": 8739,
+      "title": "一块板上的十二列颜色"
+    },
+    {
+      "scene": 22,
+      "frame": 9241,
+      "title": "AGV 机器人接板"
+    },
+    {
+      "scene": 23,
+      "frame": 9655,
+      "title": "两次送达与建库结果"
+    },
+    {
+      "scene": 24,
+      "frame": 10189,
+      "title": "测序结果与同孔位影像"
+    },
+    {
+      "scene": 25,
+      "frame": 10613,
+      "title": "新一组候选靶点"
+    },
+    {
+      "scene": 26,
+      "frame": 11067,
+      "title": "DCS 实验室规划全景"
+    },
+    {
+      "scene": 27,
+      "frame": 11347,
+      "title": "配药与培养观测如何协同？"
+    },
+    {
+      "scene": 28,
+      "frame": 11699,
+      "title": "培养、加药与成像一体化"
+    },
+    {
+      "scene": 29,
+      "frame": 12043,
+      "title": "阵列微结构孔板上的类器官培养"
+    },
+    {
+      "scene": 30,
+      "frame": 12371,
+      "title": "人源与鼠源类器官培养实例"
+    },
+    {
+      "scene": 31,
+      "frame": 12741,
+      "title": "类器官的形态与荧光成像"
+    },
+    {
+      "scene": 32,
+      "frame": 13441,
+      "title": "扰动筛选的三种读出方案"
+    },
+    {
+      "scene": 33,
+      "frame": 13693,
+      "title": "三种测序方案对比"
+    },
+    {
+      "scene": 34,
+      "frame": 14457,
+      "title": "自进化干湿闭环装备 · 全景"
+    },
+    {
+      "scene": 35,
+      "frame": 14773,
+      "title": "致谢（Thanks）"
+    }
+  ],
+  "edits": [
+    {
+      "id": "E10",
+      "start": 4743,
+      "end_exclusive": 4818,
+      "source_start": 0,
+      "source_fps": 48
+    },
+    {
+      "id": "E09",
+      "start": 5935,
+      "end_exclusive": 6015,
+      "source_start": 0,
+      "source_fps": 48
+    },
+    {
+      "id": "G03",
+      "start": 8005,
+      "end_exclusive": 8221,
+      "source_start": 0,
+      "source_fps": 48
+    },
+    {
+      "id": "G05",
+      "start": 8221,
+      "end_exclusive": 8565,
+      "source_start": 30,
+      "source_fps": 48
+    },
+    {
+      "id": "B07",
+      "start": 9166,
+      "end_exclusive": 9319,
+      "source_start": 45,
+      "source_fps": 48
+    },
+    {
+      "id": "A05",
+      "start": 9943,
+      "end_exclusive": 10101,
+      "source_start": 26,
+      "source_fps": 24
+    },
+    {
+      "id": "D04",
+      "start": 10671,
+      "end_exclusive": 11069,
+      "source_start": 130,
+      "source_fps": 48
+    }
+  ]
+}
