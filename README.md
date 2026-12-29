@@ -50,7 +50,7 @@
 
 [96XL](blender/standalone/E01_96XL.blend) · [绘生配药工作站](blender/standalone/E02B_Huisheng.blend) · [G99](blender/standalone/E14_G99.blend) · [E25](blender/standalone/E15_E25.blend) · [E16](blender/standalone/E16.blend)
 
-下图为[原房间标签 `v1.0`](https://github.com/LiShopping/DCS-lab/tree/v1.0) 的试摆预览，保留了后来由 [#8](https://github.com/LiShopping/DCS-lab/pull/8) 移除的桌端推车。更早的[现场复核版](https://github.com/LiShopping/DCS-lab/tree/4620fea83dc314666d26d5699717d619572df613)可用于对照空架位置。
+下图为[房间试摆标签 `room/v1.0`](https://github.com/LiShopping/DCS-lab/tree/room/v1.0) 的试摆预览，保留了后来由 [#8](https://github.com/LiShopping/DCS-lab/pull/8) 移除的桌端推车。更早的[现场复核版](https://github.com/LiShopping/DCS-lab/tree/4620fea83dc314666d26d5699717d619572df613)可用于对照空架位置。
 
 ![原房间试摆预览，入口在左下，左前为 T7，右侧为双桌](docs/overview.jpg)
 
@@ -119,4 +119,4 @@ cd DCS-lab
 
 </details>
 
-项目整合版使用 `project/v1.0`，房间试摆与交互汇报分别使用 `v1.0` 和 `film/v1.0`。仓库只收录可公开的工程、预览与说明。设备外观为项目示意，商标归各自权利人所有。
+项目整合版使用 `project/v1.0`，房间试摆与交互汇报分别使用 [`room/v1.0`](https://github.com/LiShopping/DCS-lab/tree/room/v1.0) 和 [`report/v1.0`](https://github.com/LiShopping/DCS-lab/tree/report/v1.0)。仓库只收录可公开的工程、预览与说明。设备外观为项目示意，商标归各自权利人所有。
