@@ -1,0 +1,31 @@
+original_ref	commit_id	pr	pr_status	content_path	description
+refs/heads/main	a0f3eac0cab6a8372c30bfd50195c0f479a0aa9e			README.md	项目主线，发布后更新首页
+refs/heads/layout/current-v06-review	4d117ca762050efd621f9677a8a4ca1493685ec4	6	merged	docs/layout	v06 复核示意与俯视对照
+refs/heads/layout/ezy-future-draft	c0ef399632a1a3b7253e2b7fcaf9dda45f4d626b	7	closed	docs/ezy-layout.md	三面环屏与设备分区草图
+refs/heads/layout/room-v1-t7-no-cart	b5818400177b4c1b7020ee078cb1724c87dd8355	8	merged	blender/master.blend	T7 双桌试摆，移除桌端推车
+refs/heads/layout/issue2-west-tour-v11	2207e28901bf385ba8e6ceb48cf97019204611d7	9	closed	docs/issue-2-v11	西侧玻璃外参观路线
+refs/heads/layout/public-tour-v14	78bea85b256cc918a3f0545a496bccebf6b02cf0	10	closed	docs/issue-2-v14	西南转角与三份独立模型 G100、TS48、YR16
+refs/heads/layout/public-tour-v16	44bc8a03c87053b037c36241e73c149d3333658e	11	closed	docs/issue-2-v16	柱后堆站与南侧展示
+refs/heads/layout/public-tour-v21	4afca0cf95d5b0c104516319de2896b3f6c07255	12	closed	docs/issue-2-v21	西廊主屏、东侧 T7 与南侧 96XL
+refs/heads/layout/public-tour-v22	060307d7c77bcfc46b7dd805e86392e98921cae7	13	merged	docs/issue-2-v22	第 22 版独立规划总装与八个视角
+refs/heads/visual/renewal-v01	3b72c2120ed2a4bc70ee87486f65c736bd335658	14	closed	docs/film/renewal-v01	第一版离线网页与运镜代码
+refs/heads/visual/renewal-v02	a16070590ba15a293eb7aff85e5f60b206e6abca	15	closed	docs/film/renewal-v02	北门入场，含离线网页压缩包和源码
+refs/heads/story/scroll-v03	159d1711174c9746c01687fd889140c3b6a7eb65	16	closed	docs/film/scroll-v03	17 幕滚动汇报网页
+refs/heads/story/brief	bb89f3e99ea2b4d87b550918aac5e63b27c0721f	17	closed	docs/film/brief.md	17 幕初版需求与转场构想
+refs/heads/story/scroll-v04	a798d00d0104778fd6ea56b9cec56bbcafafaa8a	18	closed	docs/film/scroll-v04	16 幕汇报网页与合作生态
+refs/heads/visual/renewal-v03	589654892b86ac21bbcc5ced05369877660d81aa	19	closed	docs/film/renewal-v03	机内转场、十个停点与时间线
+refs/heads/story/scroll-v05	f25f4ec2c7dea911409171c176c9e307ebd8dba8	20	closed	docs/film/scroll-v05	25 幕离线汇报与漫游合版压缩包
+refs/heads/story/scroll-v07	5f9753866c622d9db6770539eaa74c59ba0a5534	21	closed	docs/film/scroll-v07	25 个停点，方案与技术论证
+refs/heads/story/scroll-v08	8395ba20c2c3a8dc2349aa4422c41605742ff6be	22	closed	docs/film/scroll-v08	西侧飞入与原地焕新，26 个停点
+refs/heads/story/scroll-v09	c8bb73385eabc4666dc0d6caa9bf243753bf8438	23	closed	docs/film/scroll-v09	装备与类器官分镜，三路读出同屏
+refs/heads/story/scroll-v10	d044a1d1a0ea6e7f1bf299fcf849b9ed1186a28d	24	closed	docs/film/scroll-v10	32 个停点与 1080p 漫游记录
+refs/heads/story/scroll-v11	ec45120cfe91347853d8960dd5e847c8a69a895d	25	closed	docs/film/scroll-v11	第 32 幕动效与末页对照表
+refs/heads/story/scroll-v16	7339e9f220673989893e1fb879e08cb4ac017390	26	closed	docs/film/scroll-v16	35 幕汇报与漫游 08
+refs/heads/story/scroll-v18	8b3b5132a0ad2d34bfdd73278684436ae8a6f85c	27	closed	docs/film/scroll-v18	第 10、13、15 幕修订，供 v19 对照
+refs/heads/story/scroll-v19	3393e9cd166a68ed03be7c4141892ce8b2b8301c	28	merged	docs/film/scroll-v19	35 幕交互汇报的 v19 清单与恢复工具
+refs/heads/story/cinematic-c05	326eb8b7965ed0bab5a2bd5df4654d932eff8017	29	merged	docs/film/cinematic-c05	C05 连续影片制作代码与复核工具
+refs/heads/story/film-v1.0	cdb9cccea9ac211b13514b81ec6a369d60959b26	30	merged	docs/film/report-v1.0	交互汇报 1.0 讲解与校验资料
+refs/tags/archive/v06	b3a199a13b3834f59d640f19a65ef5bec978ee52				早期排布复核
+refs/tags/film/v1.0	cdb9cccea9ac211b13514b81ec6a369d60959b26				交互汇报
+refs/tags/project/v1.0	ae73b36414fc8b01b9734ad5e891688f25cf7e73				项目正式版
+refs/tags/v1.0	6300b3abe2f595528329aa376968e86ad4ad742d				T7 房间试摆

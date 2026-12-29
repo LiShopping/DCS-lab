@@ -1,122 +1,83 @@
-# DCS Lab · 干湿闭环实验室
+# DCS Lab · 初版历史归档
 
-**[最新发布 · DCS Lab 1.0](https://github.com/LiShopping/DCS-lab/releases/tag/project/v1.0)**　·　[下载工程包（42.4 MiB）](https://github.com/LiShopping/DCS-lab/releases/download/project/v1.0/DCS-Lab-1.0.zip)　·　[SHA-256 校验](https://github.com/LiShopping/DCS-lab/releases/download/project/v1.0/SHA256SUMS.txt)　·　[观看 12 秒机器人动画](docs/E16/E16-panels.mp4)
+[项目主线](https://github.com/LiShopping/DCS-lab/tree/main) · [DCS Lab 1.0 正式发布](https://github.com/LiShopping/DCS-lab/releases/tag/project/v1.0) · [各版本的完整提交号](versions.tsv)
 
-从西廊看进玻璃房，沿着展台走到南廊，对照设备摆位与参观视线。项目提供两套可编辑的 Blender 场景、E16 机器人动画、35 幕交互汇报资料和 C05 连续影片制作代码。
+这里收录项目初版发布前后的布局、漫游与汇报稿。按下表找到版本后，点击「版本内容」查看原文件，点击「原提交」查看当时的完整仓库。PR 页面保留讨论和取舍。
 
-[![第 22 版规划。西廊正对中柱三面屏，左侧是测序展台，右侧是 YellowR 16 和绘生主平台。](docs/issue-2-v22/west.jpg)](docs/issue-2-v22/west.jpg)
+## 先选版本
 
-*第 22 版规划 · 西廊视角*　[全室俯视](docs/issue-2-v22/top.jpg) · [规划说明与相机路线](docs/issue-2-v22/README.md)
-
-| 西南转角 · 透过玻璃看绘生主平台 | 南廊 · 回看 96XL 和存储区 |
-| :---: | :---: |
-| [![西南转角的玻璃外墙和绘生主平台](docs/issue-2-v22/corner.jpg)](docs/issue-2-v22/corner.jpg) | [![南廊视角下的 96XL、液氮罐和存储柜](docs/issue-2-v22/south.jpg)](docs/issue-2-v22/south.jpg) |
-
-<details>
-<summary>展开全室俯视图、东侧设备和 96XL 两侧特写</summary>
-
-**全室俯视**　入口朝下，上南下北，左东右西。
-
-[![第 22 版规划俯视图，入口在下方，西廊在右侧](docs/issue-2-v22/top.jpg)](docs/issue-2-v22/top.jpg)
-
-| 东侧 · 合成仪、T7 与风淋间 | 风淋间南侧 · 安全柜与灭火器箱 |
-| :---: | :---: |
-| [![东侧设备排列及 T7 朝向](docs/issue-2-v22/east.jpg)](docs/issue-2-v22/east.jpg) | [![风淋间旁的安全柜与红色灭火器箱](docs/issue-2-v22/safety.jpg)](docs/issue-2-v22/safety.jpg) |
-| **96XL · 侧屏与支臂** | **96XL · 另一侧外伸件** |
-| [![96XL 的侧屏、支臂和相邻液氮罐](docs/issue-2-v22/xl.jpg)](docs/issue-2-v22/xl.jpg) | [![从绘生主平台一侧查看 96XL 的外伸件](docs/issue-2-v22/side.jpg)](docs/issue-2-v22/side.jpg) |
-
-</details>
-
-## 打开工程
-
-完整解压 [DCS-Lab-1.0.zip](https://github.com/LiShopping/DCS-lab/releases/download/project/v1.0/DCS-Lab-1.0.zip)，先读 `START-HERE.txt`。用 **Blender 4.5 LTS** 打开下表中的工程，保留 `blender/` 和 `docs/` 的相对位置。浏览模型无需额外插件或 Git LFS。
-
-| 想看什么 | 打开哪个文件 | 怎么看 |
+| 要找的内容 | 当前标签 | 原标签或用途 |
 | --- | --- | --- |
-| T7 与双桌试摆 | [`blender/master.blend`](blender/master.blend) | T7 位于原空架位置，正面朝向 T20。保留右侧双桌和柱旁小台，已移除桌端推车。 |
-| 第 22 版规划 | [`docs/issue-2-v22/layout.blend`](docs/issue-2-v22/layout.blend) | 切到默认相机 `walk`，沿 648 帧路线从西廊走到南廊。 |
-| E16 面板动画 | [`blender/E16-panels.blend`](blender/E16-panels.blend) | 从第 1 帧按空格播放，每 4 秒切换一个工位。 |
+| 项目整合版 | [project/v1.0](https://github.com/LiShopping/DCS-lab/tree/project/v1.0) | 正式发布，含主场景、第 22 版规划、交互汇报资料和 C05 制作代码 |
+| 房间 T7 试摆 | [room/v1.0](https://github.com/LiShopping/DCS-lab/tree/room/v1.0) | 原 `v1.0`，仍含后续移除的桌端推车 |
+| 35 幕交互汇报 | [report/v1.0](https://github.com/LiShopping/DCS-lab/tree/report/v1.0) | 原 `film/v1.0`，播放内容沿用 v19 |
+| 早期布局与历史稿 | `archive/iterations-v1` | 本目录含原 [`archive/v06` 布局复核](https://github.com/LiShopping/DCS-lab/tree/b3a199a13b3834f59d640f19a65ef5bec978ee52) 和 19 份未合入的稿件 |
 
-小键盘 `7` 看俯视，`0` 切到相机，`F12` 渲染当前帧。没有小键盘时，可在「视图」菜单选择视点。
+交互汇报 1.0 的原始清单和校验脚本保留了发布时使用的名称 `film/v1.0`。新标签 `report/v1.0` 指向相同的提交。
 
-两套布局分别保存。第 22 版规划仍待[项目负责人确认](https://github.com/LiShopping/DCS-lab/issues/2)。摆位、参观路线和设备联动均为示意，现场安装与运行情况待核实。
+## 已整合到项目 1.0 的成果
 
-<details>
-<summary>主场景分件、独立设备与旧版对照</summary>
+第 22 版布局用于规划讨论，主场景仍为 T7 双桌试摆。交互汇报由讲者控制节奏，C05 采用连续时间线。公开工程只收录两者的说明、清单或制作代码，完整交互网页和 C05 成片另行保管。
 
-主场景引用 14 份分件。视图层为「01 · T7 试摆」，T7 在集合 32，绘生主平台与空架分别保留在隐藏集合 30、31。调整摆位时选中总装内的设备根对象，调整外形时打开[对应分件](blender/README.md)。
+| 原分支 | 版本内容 | 原提交 | PR |
+| --- | --- | --- | --- |
+| `layout/public-tour-v22` | [第 22 版独立规划总装与八个视角](https://github.com/LiShopping/DCS-lab/tree/060307d7c77bcfc46b7dd805e86392e98921cae7/docs/issue-2-v22) | [`060307d`](https://github.com/LiShopping/DCS-lab/tree/060307d7c77bcfc46b7dd805e86392e98921cae7) | [#13](https://github.com/LiShopping/DCS-lab/pull/13) |
+| `story/film-v1.0` | [交互汇报 1.0 讲解与校验资料](https://github.com/LiShopping/DCS-lab/tree/cdb9cccea9ac211b13514b81ec6a369d60959b26/docs/film/report-v1.0) | [`cdb9ccc`](https://github.com/LiShopping/DCS-lab/tree/cdb9cccea9ac211b13514b81ec6a369d60959b26) | [#30](https://github.com/LiShopping/DCS-lab/pull/30) |
+| `story/cinematic-c05` | [C05 连续影片制作代码与复核工具](https://github.com/LiShopping/DCS-lab/tree/326eb8b7965ed0bab5a2bd5df4654d932eff8017/docs/film/cinematic-c05) | [`326eb8b`](https://github.com/LiShopping/DCS-lab/tree/326eb8b7965ed0bab5a2bd5df4654d932eff8017) | [#29](https://github.com/LiShopping/DCS-lab/pull/29) |
+| `story/scroll-v19` | [35 幕交互汇报的 v19 清单与恢复工具](https://github.com/LiShopping/DCS-lab/tree/3393e9cd166a68ed03be7c4141892ce8b2b8301c/docs/film/scroll-v19) | [`3393e9c`](https://github.com/LiShopping/DCS-lab/tree/3393e9cd166a68ed03be7c4141892ce8b2b8301c) | [#28](https://github.com/LiShopping/DCS-lab/pull/28) |
+| `layout/room-v1-t7-no-cart` | [T7 双桌试摆，移除桌端推车](https://github.com/LiShopping/DCS-lab/blob/b5818400177b4c1b7020ee078cb1724c87dd8355/blender/master.blend) | [`b581840`](https://github.com/LiShopping/DCS-lab/tree/b5818400177b4c1b7020ee078cb1724c87dd8355) | [#8](https://github.com/LiShopping/DCS-lab/pull/8) |
+| `layout/current-v06-review` | [v06 复核示意与俯视对照](https://github.com/LiShopping/DCS-lab/tree/4d117ca762050efd621f9677a8a4ca1493685ec4/docs/layout) | [`4d117ca`](https://github.com/LiShopping/DCS-lab/tree/4d117ca762050efd621f9677a8a4ca1493685ec4) | [#6](https://github.com/LiShopping/DCS-lab/pull/6) |
 
-五份[独立设备](blender/README.md#独立设备)可分别打开，主场景不加载它们。
+## 早期版本与对照材料
 
-[96XL](blender/standalone/E01_96XL.blend) · [绘生配药工作站](blender/standalone/E02B_Huisheng.blend) · [G99](blender/standalone/E14_G99.blend) · [E25](blender/standalone/E15_E25.blend) · [E16](blender/standalone/E16.blend)
+下面 19 份稿件各有独立提交，PR 已关闭，未合入主线。部分版本只保存恢复脚本或清单，重建仍需当时的输入文件。
 
-下图为[原房间标签 `v1.0`](https://github.com/LiShopping/DCS-lab/tree/v1.0) 的试摆预览，保留了后来由 [#8](https://github.com/LiShopping/DCS-lab/pull/8) 移除的桌端推车。更早的[现场复核版](https://github.com/LiShopping/DCS-lab/tree/4620fea83dc314666d26d5699717d619572df613)可用于对照空架位置。
+### 布局与模型
 
-![原房间试摆预览，入口在左下，左前为 T7，右侧为双桌](docs/overview.jpg)
+[查看 v06 复核后的完整工程](https://github.com/LiShopping/DCS-lab/tree/b3a199a13b3834f59d640f19a65ef5bec978ee52) · [俯视对照](https://github.com/LiShopping/DCS-lab/tree/b3a199a13b3834f59d640f19a65ef5bec978ee52/docs/layout) · [房间 T7 试摆 v1.0](https://github.com/LiShopping/DCS-lab/tree/6300b3abe2f595528329aa376968e86ad4ad742d)
 
-</details>
+| 原分支 | 版本内容 | 原提交 | PR |
+| --- | --- | --- | --- |
+| `layout/ezy-future-draft` | [三面环屏与设备分区草图](https://github.com/LiShopping/DCS-lab/blob/c0ef399632a1a3b7253e2b7fcaf9dda45f4d626b/docs/ezy-layout.md) | [`c0ef399`](https://github.com/LiShopping/DCS-lab/tree/c0ef399632a1a3b7253e2b7fcaf9dda45f4d626b) | [#7](https://github.com/LiShopping/DCS-lab/pull/7) |
+| `layout/issue2-west-tour-v11` | [西侧玻璃外参观路线](https://github.com/LiShopping/DCS-lab/tree/2207e28901bf385ba8e6ceb48cf97019204611d7/docs/issue-2-v11) | [`2207e28`](https://github.com/LiShopping/DCS-lab/tree/2207e28901bf385ba8e6ceb48cf97019204611d7) | [#9](https://github.com/LiShopping/DCS-lab/pull/9) |
+| `layout/public-tour-v14` | [西南转角与三份独立模型 G100、TS48、YR16](https://github.com/LiShopping/DCS-lab/tree/78bea85b256cc918a3f0545a496bccebf6b02cf0/docs/issue-2-v14) | [`78bea85`](https://github.com/LiShopping/DCS-lab/tree/78bea85b256cc918a3f0545a496bccebf6b02cf0) | [#10](https://github.com/LiShopping/DCS-lab/pull/10) |
+| `layout/public-tour-v16` | [柱后堆站与南侧展示](https://github.com/LiShopping/DCS-lab/tree/44bc8a03c87053b037c36241e73c149d3333658e/docs/issue-2-v16) | [`44bc8a0`](https://github.com/LiShopping/DCS-lab/tree/44bc8a03c87053b037c36241e73c149d3333658e) | [#11](https://github.com/LiShopping/DCS-lab/pull/11) |
+| `layout/public-tour-v21` | [西廊主屏、东侧 T7 与南侧 96XL](https://github.com/LiShopping/DCS-lab/tree/4afca0cf95d5b0c104516319de2896b3f6c07255/docs/issue-2-v21) | [`4afca0c`](https://github.com/LiShopping/DCS-lab/tree/4afca0cf95d5b0c104516319de2896b3f6c07255) | [#12](https://github.com/LiShopping/DCS-lab/pull/12) |
 
-## E16 轮式双臂机器人
+### 实验室漫游
 
-[观看 12 秒无声短片](docs/E16/E16-panels.mp4) · [查看全景、特写和动画编辑说明](docs/E16/README.md)
+| 原分支 | 版本内容 | 原提交 | PR |
+| --- | --- | --- | --- |
+| `visual/renewal-v01` | [第一版离线网页与运镜代码](https://github.com/LiShopping/DCS-lab/tree/3b72c2120ed2a4bc70ee87486f65c736bd335658/docs/film/renewal-v01) | [`3b72c21`](https://github.com/LiShopping/DCS-lab/tree/3b72c2120ed2a4bc70ee87486f65c736bd335658) | [#14](https://github.com/LiShopping/DCS-lab/pull/14) |
+| `visual/renewal-v02` | [北门入场，含离线网页压缩包和源码](https://github.com/LiShopping/DCS-lab/tree/a16070590ba15a293eb7aff85e5f60b206e6abca/docs/film/renewal-v02) | [`a160705`](https://github.com/LiShopping/DCS-lab/tree/a16070590ba15a293eb7aff85e5f60b206e6abca) | [#15](https://github.com/LiShopping/DCS-lab/pull/15) |
+| `visual/renewal-v03` | [机内转场、十个停点与时间线](https://github.com/LiShopping/DCS-lab/tree/589654892b86ac21bbcc5ced05369877660d81aa/docs/film/renewal-v03) | [`5896548`](https://github.com/LiShopping/DCS-lab/tree/589654892b86ac21bbcc5ced05369877660d81aa) | [#19](https://github.com/LiShopping/DCS-lab/pull/19) |
 
-| 96XL 侧挂屏 | 绘生主平台 | 细胞冻存柜 |
-| :---: | :---: | :---: |
-| [![E16 靠近 96XL 侧屏](docs/E16/E01-wide.jpg)](docs/E16/E01-wide.jpg) | [![E16 右手指尖对准绘生主平台面板](docs/E16/E02A-hover.jpg)](docs/E16/E02A-hover.jpg) | [![E16 在细胞冻存柜前抬起左臂](docs/E16/E05-wide.jpg)](docs/E16/E05-wide.jpg) |
+### 汇报需求与交互样片
 
-可在第 61、157、253 帧查看指尖特写。手臂动作与面板光圈由关键帧控制，实际触控与自主调度能力尚未验证。
+| 原分支 | 版本内容 | 原提交 | PR |
+| --- | --- | --- | --- |
+| `story/brief` | [17 幕初版需求与转场构想](https://github.com/LiShopping/DCS-lab/blob/bb89f3e99ea2b4d87b550918aac5e63b27c0721f/docs/film/brief.md) | [`bb89f3e`](https://github.com/LiShopping/DCS-lab/tree/bb89f3e99ea2b4d87b550918aac5e63b27c0721f) | [#17](https://github.com/LiShopping/DCS-lab/pull/17) |
+| `story/scroll-v03` | [17 幕滚动汇报网页](https://github.com/LiShopping/DCS-lab/tree/159d1711174c9746c01687fd889140c3b6a7eb65/docs/film/scroll-v03) | [`159d171`](https://github.com/LiShopping/DCS-lab/tree/159d1711174c9746c01687fd889140c3b6a7eb65) | [#16](https://github.com/LiShopping/DCS-lab/pull/16) |
+| `story/scroll-v04` | [16 幕汇报网页与合作生态](https://github.com/LiShopping/DCS-lab/tree/a798d00d0104778fd6ea56b9cec56bbcafafaa8a/docs/film/scroll-v04) | [`a798d00`](https://github.com/LiShopping/DCS-lab/tree/a798d00d0104778fd6ea56b9cec56bbcafafaa8a) | [#18](https://github.com/LiShopping/DCS-lab/pull/18) |
+| `story/scroll-v05` | [25 幕离线汇报与漫游合版压缩包](https://github.com/LiShopping/DCS-lab/tree/f25f4ec2c7dea911409171c176c9e307ebd8dba8/docs/film/scroll-v05) | [`f25f4ec`](https://github.com/LiShopping/DCS-lab/tree/f25f4ec2c7dea911409171c176c9e307ebd8dba8) | [#20](https://github.com/LiShopping/DCS-lab/pull/20) |
+| `story/scroll-v07` | [25 个停点，方案与技术论证](https://github.com/LiShopping/DCS-lab/tree/5f9753866c622d9db6770539eaa74c59ba0a5534/docs/film/scroll-v07) | [`5f97538`](https://github.com/LiShopping/DCS-lab/tree/5f9753866c622d9db6770539eaa74c59ba0a5534) | [#21](https://github.com/LiShopping/DCS-lab/pull/21) |
+| `story/scroll-v08` | [西侧飞入与原地焕新，26 个停点](https://github.com/LiShopping/DCS-lab/tree/8395ba20c2c3a8dc2349aa4422c41605742ff6be/docs/film/scroll-v08) | [`8395ba2`](https://github.com/LiShopping/DCS-lab/tree/8395ba20c2c3a8dc2349aa4422c41605742ff6be) | [#22](https://github.com/LiShopping/DCS-lab/pull/22) |
+| `story/scroll-v09` | [装备与类器官分镜，三路读出同屏](https://github.com/LiShopping/DCS-lab/tree/c8bb73385eabc4666dc0d6caa9bf243753bf8438/docs/film/scroll-v09) | [`c8bb733`](https://github.com/LiShopping/DCS-lab/tree/c8bb73385eabc4666dc0d6caa9bf243753bf8438) | [#23](https://github.com/LiShopping/DCS-lab/pull/23) |
+| `story/scroll-v10` | [32 个停点与 1080p 漫游记录](https://github.com/LiShopping/DCS-lab/tree/d044a1d1a0ea6e7f1bf299fcf849b9ed1186a28d/docs/film/scroll-v10) | [`d044a1d`](https://github.com/LiShopping/DCS-lab/tree/d044a1d1a0ea6e7f1bf299fcf849b9ed1186a28d) | [#24](https://github.com/LiShopping/DCS-lab/pull/24) |
+| `story/scroll-v11` | [第 32 幕动效与末页对照表](https://github.com/LiShopping/DCS-lab/tree/ec45120cfe91347853d8960dd5e847c8a69a895d/docs/film/scroll-v11) | [`ec45120`](https://github.com/LiShopping/DCS-lab/tree/ec45120cfe91347853d8960dd5e847c8a69a895d) | [#25](https://github.com/LiShopping/DCS-lab/pull/25) |
+| `story/scroll-v16` | [35 幕汇报与漫游 08](https://github.com/LiShopping/DCS-lab/tree/7339e9f220673989893e1fb879e08cb4ac017390/docs/film/scroll-v16) | [`7339e9f`](https://github.com/LiShopping/DCS-lab/tree/7339e9f220673989893e1fb879e08cb4ac017390) | [#26](https://github.com/LiShopping/DCS-lab/pull/26) |
+| `story/scroll-v18` | [第 10、13、15 幕修订，供 v19 对照](https://github.com/LiShopping/DCS-lab/tree/8b3b5132a0ad2d34bfdd73278684436ae8a6f85c/docs/film/scroll-v18) | [`8b3b513`](https://github.com/LiShopping/DCS-lab/tree/8b3b5132a0ad2d34bfdd73278684436ae8a6f85c) | [#27](https://github.com/LiShopping/DCS-lab/pull/27) |
 
-## 35 幕汇报与影片
+## 取回历史文件
 
-- **[交互汇报 1.0](docs/film/report-v1.0/README.md)** 由讲者控制节奏。[逐幕讲解与转场](docs/film/report-v1.0/stops.md)列出 11 个实验室停点，播放内容沿用 [v19 的版本清单与恢复工具](docs/film/scroll-v19/README.md)。
-- **[C05 连续影片](docs/film/cinematic-c05/README.md)** 使用独立时间线。制作代码和[剪辑清单](docs/film/cinematic-c05/version.json)记录七处镜头修订，全片 14,953 帧，约 5 分 12 秒。
+本标签的 ZIP 仅包含版本目录和提交表。下载完整项目请使用[正式发布包](https://github.com/LiShopping/DCS-lab/releases/download/project/v1.0/DCS-Lab-1.0.zip)。如需查看某一版工程，可点击上表的原提交，在该版本页面下载源码。
 
-公开包内可直接播放 E16 短片。完整交互 HTML、C05 成片和重建所需的授权素材未随包分发。
+完整的 Git 历史包含这 19 份独立稿件。已有副本如果只取过主线，可在仓库根目录取回归档。以下命令随后列出 #10 的独立模型和 #15 的预演文件，不切换当前分支。
 
-## 检查与预览
-
-<details>
-<summary>生成主场景全景与俯视图</summary>
-
-从项目根目录运行，必要时将 `blender` 换成本机 Blender 可执行文件的路径。
-
-```bash
-blender -b --factory-startup --disable-autoexec --python-exit-code 1 blender/master.blend --python scripts/onboard.py
+```sh
+git fetch --no-tags origin refs/tags/archive/iterations-v1:refs/tags/archive/iterations-v1
+git ls-tree -r --name-only 78bea85b256cc918a3f0545a496bccebf6b02cf0 -- docs/issue-2-v14
+git ls-tree -r --name-only a16070590ba15a293eb7aff85e5f60b206e6abca -- docs/film/renewal-v02
 ```
 
-看到三行 `PASS`、两行 `PREVIEW` 和一行 `READY` 后，在输出的 `renders/onboarding-*/` 目录查看 `01-overview.png` 和 `02-top.png`。只检查工程时，把命令末尾的脚本换成 `scripts/check_scene.py`。
-
-</details>
-
-<details>
-<summary>检查汇报停点和影片剪辑</summary>
-
-在项目根目录用 Python 3.11 或更高版本运行，无需媒体素材。
-
-```bash
-python3 docs/film/report-v1.0/verify.py
-python3 docs/film/cinematic-c05/assemble.py check
-python3 docs/film/cinematic-c05/test_cut.py
-```
-
-</details>
-
-## 开始参与
-
-[项目状态](STATUS.md) · [协作与 PR](docs/collaboration.md) · [Agent 接手指南](AGENTS.md) · [全部发布版本](https://github.com/LiShopping/DCS-lab/releases)
-
-```bash
-git clone --depth 1 --no-tags https://github.com/LiShopping/DCS-lab.git
-cd DCS-lab
-```
-
-已有副本先用 `git status --short --branch` 核对分支与改动。在干净的 `main` 上执行 `git pull --ff-only origin main`，再用 Blender 重新打开工程。每份工程同一时间由一人编辑。布局确认后，再按[汇报叙事 #3](https://github.com/LiShopping/DCS-lab/issues/3)推进正式叙事。
-
-<details>
-<summary>交给 Agent 的首次复现说明</summary>
-
-> 请先读 AGENTS.md 和 STATUS.md。在 main 上只读打开 blender/master.blend，核对 T7、白柱、T20 和双桌，确认空架与绘生主平台已隐藏。报告所用提交、检查结果和未验证项。保留本地改动，不发表评论或推送。
-
-</details>
-
-项目整合版使用 `project/v1.0`，房间试摆与交互汇报分别使用 `v1.0` 和 `film/v1.0`。仓库只收录可公开的工程、预览与说明。设备外观为项目示意，商标归各自权利人所有。
+交互汇报的[校验清单](https://github.com/LiShopping/DCS-lab/blob/cdb9cccea9ac211b13514b81ec6a369d60959b26/docs/film/report-v1.0/manifest.json)也引用了 #17 的初版需求和 #19 的机内转场，两份原提交都包含在归档历史中。
